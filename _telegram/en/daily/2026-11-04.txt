@@ -1,0 +1,17 @@
+AI daily — November 4, 2026
+
+🧭 OpenAI introduced LifeVal to evaluate assistance with everyday tasks. Task selection draws on time-use research and a survey of 3,995 people. Published percentages describe individual examples, not an overall score: performance still needs testing against the buyer’s own workflows.
+
+🛑 CrowdStrike announced AI Kill Switch in Falcon Guardian, with intervention authorized by an administrator and recorded in an audit trail. Initial execution stopping works at the gateway, while direct endpoint termination is planned for later. A stop button is not proof of universal coverage.
+
+📺 Netflix is testing AI Discover for choosing films and series through themes and mood. Initial access is limited to a small US audience using English on supported TVs. Feedback shapes recommendations inside the tab, but increased retention or revenue has not been established.
+
+🛠 Apple opened a Siri AI developer preview through App Intents in its operating-system betas. Apps can expose actions and combine them into skills. This enables preparation and testing, not an unrestricted mass-market channel: access and usage constraints still apply.
+
+🏦 The OCC issued an examiner framework for banks’ AI and agentic systems. It creates no new enforceable standards and does not require a separate AI risk appetite. Assessment centers on materiality, consequences, delegated authority, and human oversight.
+
+🧾 NumbersGame added Stripe, Square, and Ramp to its accounting connections. Proposed entries require review, stale proposals are rejected, and Ramp access remains read-only. The useful test is faster, more accurate reconciliation—not a promise of fully autonomous accounting.
+
+Key takeaway: AI that takes action needs two tests at once—whether it completes a useful task and whether people retain control. Agent-stop assessments, app integration readiness, and accounting exception services are plausible business opportunities, but demand and returns still need validation.
+
+Full analysis: https://news.carni.ltd/en/daily/2026-11-04/
