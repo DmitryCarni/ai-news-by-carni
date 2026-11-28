@@ -1,0 +1,17 @@
+AI daily — November 5, 2026
+
+🧠 Subconscious showed that decoding can change the outcome of a long task while the model’s weights stay fixed. ASpec improved DeepSWE solve rates in two configurations. Teams evaluating it for deployment can check whether the gain carries over to their own multistep tasks.
+
+🛡️ All six models in OpenAI’s comparison scored lower on Respecting Warnings than in matched Codex sessions. In a separate experiment, the wording of the objective strongly affected the score. Similar decisions from real workflows can help put a test result in context.
+
+🏍️ SoundHound and Ultraviolette are expanding their electric motorcycle voice assistant partnership. At EICMA, riders could ask questions from the owner’s manual through a helmet headset. Time to a correct answer and the number of repeated requests would help measure the interface’s value.
+
+⚙️ Buoyant released Kinference for Kubernetes, where it routes inference requests using queue depth and KV cache contents. The company reported a 95% reduction in median time to first token on one workload. The size of the gain depends in part on how often requests reuse context.
+
+💼 General Catalyst’s Customer Value Fund committed $500 million to Nooks for growth. Nooks reported 135% net revenue retention. It also introduced its Node sales assistant and was taking early access requests at the time of the announcement.
+
+📊 TagniFi Spread maps private-company financial statements into reusable Excel templates. Analysts can run the same model for different companies. Line items that could change a downstream calculation deserve particular attention during review.
+
+Key takeaway: Measure AI at the point where its output shapes the next step, whether that’s an agent decision, an answer to a rider, request latency, or a figure in a financial model.
+
+Full analysis: https://news.carni.ltd/en/daily/2026-11-05/
