@@ -37,6 +37,22 @@ layout: default
   {% assign report_content = report_content | replace: '>Measuring the full cost of AI-assisted insurance work</h3>', '>How to make money with AI? Idea 3: Measuring the full cost of AI-assisted insurance work</h3>' %}
 {% endif %}
 
+{% comment %} Daily business ideas: always break after the commercial question, preserving a single H3 and its anchor. {% endcomment %}
+{% if page.report_type == 'daily' or page.report_type == 'daily_en' %}
+  {% assign idea_date = page.report_date | date: '%Y-%m-%d' %}
+  {% if idea_date >= '2026-11-06' %}
+    {% if page.report_type == 'daily_en' %}
+      {% assign idea_question = 'How to make money with AI?' %}
+      {% assign idea_label = 'Idea' %}
+    {% else %}
+      {% assign idea_question = 'Как заработать на ИИ?' %}
+      {% assign idea_label = 'Идея' %}
+    {% endif %}
+    {% assign idea_heading_chunks = report_content | split: '<h3' %}
+    {% capture report_content %}{% for chunk in idea_heading_chunks %}{% assign rendered_chunk = chunk %}{% unless forloop.first %}<h3{% assign heading_open = chunk | split: '>' | first %}{% for idea_number in (1..3) %}{% capture old_lead %}{{ heading_open }}>{{ idea_question }} {{ idea_label }} {{ idea_number }}: {% endcapture %}{% assign lead_length = old_lead | size %}{% assign actual_lead = chunk | slice: 0, lead_length %}{% if actual_lead == old_lead %}{% capture new_lead %}{{ heading_open }}>{{ idea_question }}<br>{{ idea_label }} {{ idea_number }}: {% endcapture %}{% assign rendered_chunk = chunk | replace_first: old_lead, new_lead %}{% break %}{% endif %}{% endfor %}{% endunless %}{{ rendered_chunk }}{% endfor %}{% endcapture %}
+  {% endif %}
+{% endif %}
+
 <article class="report">
 {{ report_content }}
 </article>
