@@ -1,0 +1,15 @@
+AI daily — November 7, 2026
+
+🤖 Japan’s AIRoA released the weights and code for a two-armed robot model trained on demonstrations recorded with handheld grippers. In the association’s own evaluation across ten tasks, the model averaged a 78% success rate. AIRoA is still planning to release the training dataset.
+
+🔐 OpenAI began offering GPT‑6 Cyber through its API and Codex to a small group of approved Daybreak Red customers. API requests are restricted to approved networks by default. The company also evaluated whether the model stayed within the bounds of an authorized task.
+
+📁 Dropbox began rolling out AI that can create folders, rename files in bulk and assemble PDFs from one approved plan. The company says the update had reached more than 70,000 teams at the time of the announcement. The initial rollout is in English.
+
+🌐 AWS made Web Answer generally available in Amazon Bedrock AgentCore. It searches the web and returns a cited answer in a single call. Administrators can limit which domains it uses, and launch pricing is $10 per 1,000 calls.
+
+💳 BMO is introducing AI to match card inquiries to transactions and find the relevant policy for contact centre employees. The bank aims to cut handling time by 20% to 30% for eligible inquiries. Employees verify the information and remain accountable for decisions.
+
+🧾 Wolters Kluwer announced new AI features for Canadian Taxprep. The software uses last year’s return and current answers to tailor intake questions, then extracts information from incoming documents. A tax professional checks the information before it moves forward.
+
+Full analysis: https://news.carni.ltd/en/daily/2026-11-07/
