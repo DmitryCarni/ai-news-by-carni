@@ -1,0 +1,17 @@
+AI daily — November 6, 2026
+
+🧠 Thinking Machines Lab released Inkling 2 Small for use and fine-tuning through Tinker. The weights were closed at launch. The company plans to release them after external safety testing.
+
+🛡️ METR estimates that by October, Anthropic’s models were improving on well-specified tasks about twice as fast as during the baseline period. AI probably accounted for most of the acceleration, though that judgment is uncertain and some key evidence remains confidential.
+
+⚙️ ElevenLabs integrated its voice agents with four contact center platforms. An agent can handle one step in an existing call flow.
+
+🖥️ NVIDIA described open-source tools for testing Kubernetes GPU clusters under load. Operators set performance thresholds to suit their own workloads.
+
+💰 In Capgemini’s survey, 59% of financial firms said they were piloting or deploying systems with multiple AI agents. Only 10% said they could already coordinate them across the organization.
+
+🛠️ Anthropic began rolling out the Personal Finance beta in Claude to paid subscribers in the US. Bank and card accounts connect through Plaid with read-only access, so Claude can review transactions without moving money.
+
+Key takeaway: Voice agents are moving into existing contact centers as financial firms work to prove the return on their AI deployments.
+
+Full analysis: https://news.carni.ltd/en/daily/2026-11-06/
