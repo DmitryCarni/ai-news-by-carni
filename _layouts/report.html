@@ -26,6 +26,17 @@ layout: default
   {% assign report_content = report_content | replace: old_profile_long, '' %}
 {% endfor %}
 
+{% comment %} Owner-approved display-only preview for the delivered 2026-11-06 Daily. Keep all four published source files and their delivery receipts unchanged. Daily from 2026-11-07 is formatted by the assembler. {% endcomment %}
+{% if page.url == '/daily/2026-11-06/' %}
+  {% assign report_content = report_content | replace: '>Голосовой ИИ для записи и переноса визитов</h3>', '>Как заработать на ИИ? Идея 1: Голосовой ИИ для записи и переноса визитов</h3>' %}
+  {% assign report_content = report_content | replace: '>Приёмка GPU-кластеров под реальные задачи ИИ</h3>', '>Как заработать на ИИ? Идея 2: Приёмка GPU-кластеров под реальные задачи ИИ</h3>' %}
+  {% assign report_content = report_content | replace: '>Учёт полной стоимости работы ИИ-агентов в страховании</h3>', '>Как заработать на ИИ? Идея 3: Учёт полной стоимости работы ИИ-агентов в страховании</h3>' %}
+{% elsif page.url == '/en/daily/2026-11-06/' %}
+  {% assign report_content = report_content | replace: '>Voice AI for booking and rescheduling service appointments</h3>', '>How to make money with AI? Idea 1: Voice AI for booking and rescheduling service appointments</h3>' %}
+  {% assign report_content = report_content | replace: '>GPU cluster acceptance testing for real AI workloads</h3>', '>How to make money with AI? Idea 2: GPU cluster acceptance testing for real AI workloads</h3>' %}
+  {% assign report_content = report_content | replace: '>Measuring the full cost of AI-assisted insurance work</h3>', '>How to make money with AI? Idea 3: Measuring the full cost of AI-assisted insurance work</h3>' %}
+{% endif %}
+
 <article class="report">
 {{ report_content }}
 </article>
