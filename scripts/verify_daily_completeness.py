@@ -402,6 +402,42 @@ def verify_date(date: str, errors: list[str]) -> None:
 
         def verify_reader_teaser(label: str, teaser: str, header: str, takeaway_marker: str, full_marker: str, expected_url: str) -> None:
             stripped = teaser.strip()
+            # New Daily Telegram format is prospective from the first unpublished
+            # issue; all archived dates retain their previous editorial rules.
+            if date >= "2026-11-06":
+                def size(value: str) -> int:
+                    return len(value.encode("utf-16-le")) // 2
+
+                blocks = re.split(r"\n\s*\n", stripped)
+                if not 750 <= size(stripped) <= 3500:
+                    fail(errors, f"{date}: {label} Telegram teaser outside 750–3500 characters")
+                if (not blocks or blocks[0] != header or not stripped.startswith(header + "\n")
+                        or blocks[-1] != full_marker + " " + expected_url):
+                    fail(errors, f"{date}: {label} Telegram teaser has wrong header or footer")
+                if len(re.findall(r"https?://[^\s]+", stripped, re.I)) != 1:
+                    fail(errors, f"{date}: {label} Telegram teaser must have exactly one URL")
+                if re.search(r"[<>\x00\r]|\*\*|\[[^\n]*\]\(|^\s*#{1,6}\s", stripped, re.M):
+                    fail(errors, f"{date}: {label} Telegram teaser must be plain text")
+                forbidden = ("неполного выпуска", "шесть сигналов вместо", "6/6", "missingrubrics", "watchdog",
+                             "staging", "recovery", "research_pending", "pipeline")
+                if any(term in stripped.casefold() for term in forbidden):
+                    fail(errors, f"{date}: {label} Telegram teaser leaks internal process language")
+                stories = blocks[1:-1]
+                if len(stories) == 7:
+                    tail = stories.pop()
+                    if (not tail.startswith(takeaway_marker + " ") or not tail[len(takeaway_marker):].strip()
+                            or "\n" in tail):
+                        fail(errors, f"{date}: {label} Telegram optional takeaway has wrong format")
+                if len(stories) != 6:
+                    fail(errors, f"{date}: {label} Telegram must contain exactly six news paragraphs")
+                for idx, paragraph in enumerate(stories, 1):
+                    first = ord(paragraph[0]) if paragraph else 0
+                    if (not paragraph or paragraph != paragraph.strip() or not 70 <= size(paragraph) <= 520
+                            or "\n" in paragraph or paragraph.count(";") > 2
+                            or not (0x1F300 <= first <= 0x1FAFF or 0x2600 <= first <= 0x27BF)
+                            or re.search(r"Главный вывод:|Key takeaway:|Полный разбор:|Full analysis:|Где есть потенциал для продукта:|Where there.s product potential:", paragraph, re.I)):
+                        fail(errors, f"{date}: {label} Telegram story paragraph {idx} violates format")
+                return
             if not stripped.startswith(header):
                 fail(errors, f"{date}: {label} Telegram teaser has wrong header")
 
