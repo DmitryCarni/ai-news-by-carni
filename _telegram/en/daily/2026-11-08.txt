@@ -1,0 +1,15 @@
+AI daily — November 8, 2026
+
+🧮 Physical Superintelligence published a proof of the Aaronson–Ambainis conjecture and a machine-checkable formalization. The lab says a research system using a non-public Anthropic model found the proof. Lean accepted the final version.
+
+🎭 China’s cyberspace regulator reported that platforms had removed more than 47,000 items and taken action on 3,961 accounts in its campaign against AI impersonation of public figures. The examples included fake endorsements and false reports of illness.
+
+🗂️ Meta added personal workspaces to Muse that users can create by describing a task. Users can check off items and edit notes, and Meta says connected apps can keep some of the information current in the background.
+
+🛠️ GitHub expanded API access to Copilot code review settings and added fields that identify its comments. In Balanced mode, three models review the changes and a fourth combines their findings.
+
+🏦 China Pacific Insurance opened a three-year tender covering AI infrastructure, agents, and a corporate knowledge platform. Bidders for the relevant lots must show prior work in finance or insurance.
+
+📊 IBM Apptio made its tool for linking AI spending to measurable outcomes and retaining supporting evidence generally available. A new monthly report combines spending on tokens, seats, licenses, and credits.
+
+Full analysis: https://news.carni.ltd/en/daily/2026-11-08/
