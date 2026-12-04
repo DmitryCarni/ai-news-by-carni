@@ -1,0 +1,15 @@
+AI daily — November 11, 2026
+
+🧠 Anthropic introduced Claude Fable 5.2 and Mythos 5.2. Fable is generally available, while Mythos requires organizational verification. In Anthropic’s own benchmark, Fable came close to Opus at roughly half the reported cost per task.
+
+🛡️ Australia proposed requiring frontier AI developers to allow independent model evaluations and report incidents promptly. A new regulator would oversee the rules, with exact reporting deadlines still to be worked out.
+
+🎙️ DeepL added Aure to its voice translation service. The company says it carries changes in pace and tone across languages as people speak. The initial rollout covers eight languages.
+
+🧩 Google released the Gemini Decisions API. Apps can ask a set of questions about shared materials, including photos and PDFs, and get probabilities for the possible answers in one call. They can use those scores to send uncertain cases to a reviewer.
+
+📊 IntellectAI released a tool that helps insurers assess how a quote could affect their portfolio before binding coverage. Underwriters can trace aggregate figures back to policies and claims, and decisions are recorded in an audit trail.
+
+🧾 CodeROI added project-level tracking for AI tool spending for customers in the US and Canada. It prepares monthly journal entries for an accountant to review and collects data from the point of connection.
+
+Full analysis: https://news.carni.ltd/en/daily/2026-11-11/
