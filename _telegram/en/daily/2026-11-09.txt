@@ -1,0 +1,17 @@
+AI daily — November 9, 2026
+
+🧩 SK Telecom, NVIDIA, and Rebellions agreed to test a rack where GPUs process the request and its context while another type of accelerator generates the answer. The partners have yet to measure the expected gains in speed and energy efficiency.
+
+🛡️ Varonis announced that new Atlas controls are available for browsers, work computers, and requests routed through its AI gateway. A tool call can be checked against the agent's assigned purpose.
+
+⚖️ The American Arbitration Association made AI Arbitrator available for commercial disputes between businesses that can be decided on documents. The parties check how the AI understood their submissions, and an arbitrator issues the final award.
+
+🛠️ OpenAI's Go SDK now supports asynchronous tool calls. Applications can also set prompt-cache retention for an agent session to 30 minutes or 12 hours.
+
+🏦 Deutsche Bank and Ant Digital Technologies proposed a design for wholesale payments in which an agent recommends a transaction, a separate layer checks authorization, and a settlement system executes it. The announcement gave no details of a rollout at the bank.
+
+📒 BlackLine plans to integrate three AI tools for the financial close with SAP Joule. They would help accountants prepare reconciliations, match transactions, and calculate accruals across systems. The company gave no availability date.
+
+Key takeaway: In arbitration, payments, and accounting, AI can prepare the work and propose actions, with review and approval handled separately.
+
+Full analysis: https://news.carni.ltd/en/daily/2026-11-09/
