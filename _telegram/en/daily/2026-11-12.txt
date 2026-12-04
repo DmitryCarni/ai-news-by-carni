@@ -1,0 +1,15 @@
+AI daily — November 12, 2026
+
+🖥️ NVIDIA announced Jensen Huang’s departure. Colette Kress was named interim CEO and remains CFO. The board said it expects operations to continue without interruption and customer commitments to be met.
+
+🛡️ Expel opened early access to monitoring for Claude Code and Cowork. It links agent session records to workstation telemetry to help analysts trace suspicious activity. Claude Chat monitoring is now generally available to customers of the service.
+
+🏭 Select Infor Velocity Suite customers can now handle manufacturing workflows from Claude. A buyer can see which orders a late delivery will affect and, after explicitly approving the action, place a replacement order in Infor.
+
+📱 Expo launched cloud iOS simulators and Android emulators for customers on paid plans. An agent can reproduce a bug and check its fix, and reviewers can inspect a screen recording and logs alongside the code change.
+
+💳 Wirex opened invite-only access to Navoka, its AI payments agent. Wirex says the agent gets a dedicated account and card, and card transactions outside the account holder’s rules require their approval.
+
+📊 RightRev announced agents for revenue accounting. They draft recognition rules, test accounting scenarios and prepare explanations of discrepancies with the general ledger for finance to review.
+
+Full analysis: https://news.carni.ltd/en/daily/2026-11-12/
