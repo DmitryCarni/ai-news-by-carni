@@ -1,0 +1,15 @@
+AI daily — November 13, 2026
+
+🔌 Smartbird secured more than 3.7 MW at an Expedient data center for dedicated AI infrastructure. It is targeting deployments in the first half of 2027. The company did not disclose how much equipment is installed or how much capacity paying customers will use.
+
+🏦 In BCG’s study of 26 systemically important banks, 73% allowed AI agents to handle selected production tasks. Only 8% reported comprehensive controls that explicitly covered agents. No participant allowed broad production use.
+
+🏥 Dyania and NVIDIA announced a collaboration on analyzing patient charts inside hospital networks. Dyania says its system answered 88 questions per patient in a Cleveland Clinic study of 7,812 aortic valve recipients. The partners are still evaluating use at the point of care.
+
+🔀 Forum Systems released QS Platform 10. It routes each request to a private or public model based on data policy, quality requirements and cost. A separate gateway checks which actions the agent may take in an enterprise system.
+
+📋 Definity and Guidewire plan to put AI guidance on the screen brokers already use to service policies. The insurer also wants to use broker questions to improve policy documentation and training. It has yet to report measured time savings.
+
+🔎 Mutual clients of GLG and Rogo can now search expert interviews alongside their own call histories and investment research. Knowing who made each statement helps an analyst spot when two documents quote the same expert.
+
+Full analysis: https://news.carni.ltd/en/daily/2026-11-13/
