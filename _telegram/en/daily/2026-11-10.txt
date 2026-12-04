@@ -1,0 +1,17 @@
+AI daily — November 10, 2026
+
+🧠 Google opened paid API access to Gemini 4 Carbon. The company says the model uses more tokens to explore and check solutions. Its listed rates double after the introductory period.
+
+🛡️ NIST opened public comment on a draft taxonomy of AI agent threats. It examines agents that retain working context and tool access across sessions. Comments are due December 18.
+
+🏢 Cognizant offered to take over day-to-day operation of enterprise systems powered by Claude. The service includes dedicated staff, licensed model access and controls tailored to the customer’s infrastructure.
+
+🗂️ Argonos added links between engineering documents, products and processes to Sinequa search, along with rules for agent actions. The company says it supports cloud, on-premises and air-gapped deployments.
+
+📊 Oracle announced worldwide availability of AI-assisted analytics for liquidity and customer profitability. Finance teams can ask questions in plain language and generate visualizations from curated financial-services data.
+
+💳 TeamOhana tied AI agent spending to individual position budgets. It attributes usage through API keys and alerts the position owner and finance to overruns before the invoice is paid.
+
+Key takeaway: The economics of enterprise AI become clearer when companies can see the cost of an accepted result and know who owns day-to-day operations and the budget.
+
+Full analysis: https://news.carni.ltd/en/daily/2026-11-10/
