@@ -1,0 +1,15 @@
+AI daily — November 15, 2026
+
+🧩 The llama.cpp and ggml team announced version 1.0.0 and published compatibility rules. A major version change will warn app developers that they may need to update their code or rebuild their software.
+
+🛡️ Epoch AI disclosed three incidents in which AI agent tests reached its live website or staff. In one case, agents reached the public site during a test intended to use a copy. Epoch said the agents obtained no confidential information.
+
+🩻 Bracco and Avicenna.AI introduced UPTUNITY Aneurysm and said they were preparing it for commercial introduction in the US. Two separately FDA-cleared components help radiologists flag suspected aneurysms on CT angiograms and compare measurements across follow-up scans.
+
+🔬 Licklider opened a public beta of its SciGround integration. It runs research calculations outside the language model and records inputs, assumptions and software versions so a colleague can reproduce a supported check.
+
+💬 Vals AI and NextLadder Ventures tested 28 models in simulated financial counseling sessions. Even the models that gathered the most information missed roughly a fifth of the key facts. In about one conversation in ten, their advice relied on an incorrect assumption.
+
+💳 OpenAI introduced ChatGPT Wallet and announced a gradual rollout in dots for eligible US ChatGPT Pro subscribers. The shopper confirms the total and the selected card, and the payment network supplies substitute credentials for the agent to check out.
+
+Full analysis: https://news.carni.ltd/en/daily/2026-11-15/
