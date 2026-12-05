@@ -1,0 +1,17 @@
+AI daily — November 18, 2026
+
+🖥️ NVIDIA’s data center revenue reached $107.6 billion. The company said Vera Rubin racks had begun shipping and were operating at several cloud providers. The revenue figure covers the entire data center business.
+
+🔎 Alteryx announced governance features for AI chats. The company says staff can see where data came from, check quality indicators, and confirm whether the calculation workflow has been approved.
+
+🧪 Oracle opened early access to AI agents for clinical trial operations. In Oracle’s example, an agent identifies likely causes of a deviation and suggests actions within the trial protocol. Staff approve any action before it goes ahead.
+
+⚙️ Pulumi opened a public preview of tools that put engineers and AI agents through the same release pipeline. An agent can propose a fix, and an engineer can review both the code change and the plan for what it would change in the infrastructure.
+
+🏦 Stitch announced AI agents built into its banking platform. The company says they can work with limits and fees through the bank’s services, with scoped permissions, separate sign-off, and a record of their actions.
+
+🧾 Chargebee opened early access to Arc for contracts, receivables, and revenue recognition. It links extracted terms to their sources so staff can check how a contract amendment affects an invoice and the revenue calculation.
+
+Key takeaway: When AI proposes an action, its value depends on how quickly people can check the evidence and see what would change.
+
+Full analysis: https://news.carni.ltd/en/daily/2026-11-18/
