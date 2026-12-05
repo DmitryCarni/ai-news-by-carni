@@ -1,0 +1,17 @@
+AI daily — November 17, 2026
+
+🧠 OpenAI released GPT-6.2 Astra for demanding work and Sol for everyday tasks. Astra's standard API input and output prices fell 20% from GPT-6 Astra, while Sol kept its previous rates.
+
+🔐 Linx Security announced agent discovery beyond official development platforms and permission checks before each tool call routed through a connected gateway.
+
+🏡 LifeLoop made Olia generally available on its senior living platform. The assistant uses scheduling and attendance data and can put an activity on the calendar once a staff member approves it.
+
+⚙️ Google Colab opened an API and an MCP endpoint for running Python without a browser. Both are available to all Colab users, while access to specific compute resources depends on the subscription.
+
+🏦 Scotiabank rolled out AI financial statement analysis to its entire Canadian Commercial Banking team. The bank says the initial analysis for a new deal fell from about an hour to under a minute.
+
+🧾 Ordway added invoice matching for checks that appear as a single bank deposit. Its agent reads individual check images and the bank's detailed report, and accounting staff can override suggested matches.
+
+Key takeaway: The cost of using AI in a workflow depends on how much time people still spend reviewing, correcting, and finishing the job.
+
+Full analysis: https://news.carni.ltd/en/daily/2026-11-17/
