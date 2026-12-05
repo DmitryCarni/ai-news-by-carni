@@ -420,7 +420,12 @@ def verify_date(date: str, errors: list[str]) -> None:
                     fail(errors, f"{date}: {label} Telegram teaser must be plain text")
                 forbidden = ("неполного выпуска", "шесть сигналов вместо", "6/6", "missingrubrics", "watchdog",
                              "staging", "recovery", "research_pending", "pipeline")
-                if any(term in stripped.casefold() for term in forbidden):
+                # From the 18 November editorial issue, natural English news terminology is allowed.
+                # Only explicit internal markers/context are rejected; RU retains its original rules.
+                internal_process = re.search(r"missingrubrics|research_pending|editorial_(?:reserve|result|assembly)|wrapup_replay|editorial-telegram-format-v2|(?:carni2|our editorial|our daily editorial|this editorial)\s+(?:pipeline|recovery(?: gate)?|staging|watchdog|process|workflow)|(?:six|6)\s+(?:signals|rubrics)\s+instead|6/6\s+(?:rubrics|editorial checks)|(?:our|the)\s+editorial\s+(?:checks|selection process)", stripped, re.I)
+                if (date >= "2026-11-18" and internal_process) or (
+                        not (label == "EN" and date >= "2026-11-18")
+                        and any(term in stripped.casefold() for term in forbidden)):
                     fail(errors, f"{date}: {label} Telegram teaser leaks internal process language")
                 stories = blocks[1:-1]
                 if len(stories) == 7:
