@@ -1,0 +1,15 @@
+AI daily — November 14, 2026
+
+🌦️ Google DeepMind opened up archives of satellite observations and rainfall estimates for weather models. The estimates cover 15-minute intervals and arrive about five hours later on average.
+
+🔒 Cursor says a key exposed at a vendor was used to copy AI coding-agent traces in October. Some of the traces, collected outside Privacy Mode, contained unredacted secrets.
+
+☎️ Pine AI says its agent can switch from a website to a phone call within the same task. The company gives the example of changing a reservation that can only be updated by phone.
+
+⚙️ Mastra added a way to reconnect to a running AI agent after a connection drops. The interface can replay missed events and continue following the same run.
+
+🏦 Starling announced transfers that customers can set up by typing or dictating an instruction. Customers approve the payment in the app, and the bank plans to reach all retail customers by year-end.
+
+🧾 Workday and Zuora expanded their integration for usage-based services. The companies say finance teams can compare AI usage and customer charges with the revenue recorded in their accounts.
+
+Full analysis: https://news.carni.ltd/en/daily/2026-11-14/
