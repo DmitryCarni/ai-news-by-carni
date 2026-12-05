@@ -1,0 +1,17 @@
+AI daily — November 16, 2026
+
+🧠 Alibaba released Qwen4-Max with a context window of up to one million tokens and lower token prices. In its own evaluation, the company reported that average task costs fell by about 60% compared with the previous model.
+
+🛡️ OpenAI announced a classifier that flags images showing signs of child sexual abuse. In the company’s test, it would have sent 48% fewer images to human reviewers while maintaining roughly the same level of detection.
+
+🏥 League made its AI services for insurers and care providers generally available. They help members find in-network doctors and patients schedule appointments, with complex requests passed to staff along with the conversation context.
+
+⚙️ Microsoft added two experimental execution environments to its MXC SDK: a local MicroVM for Linux workloads on Windows and Cloud PCs through Windows 365 for Agents. The Cloud PC integration currently works only in Microsoft’s test tenant.
+
+💰 EY US and Stuut announced an alliance to automate accounts receivable. Their plans cover collections, invoice disputes, and matching incoming payments to outstanding invoices.
+
+🧾 RTC brought its Qatar e-invoicing and reconciliation tool to the SAP Store. The top edition uses AI to flag anomalies and points reviewers to the underlying records.
+
+Key takeaway: Lower model prices change what each call costs. The value of the whole workflow still depends on how it handles exceptions and verifies results.
+
+Full analysis: https://news.carni.ltd/en/daily/2026-11-16/
