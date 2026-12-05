@@ -1,0 +1,17 @@
+AI daily — November 19, 2026
+
+📈 Anthropic priced its IPO at $83 a share. The base offering had a gross value of $81.34 billion, with about $79.38 billion attributable to shares sold by the company before fees and expenses. Closing was expected on November 20, subject to customary conditions.
+
+🛡️ Mitiga announced the availability of its monitoring service for AI agents. The company says it connects an agent’s activity across systems and can revoke access where the connected system supports that action.
+
+🎮 Google began rolling out Genie 4 to eligible AI Ultra subscribers. Users can change the weather or add characters while moving through a generated world, with ambient sound and dialogue that respond to what happens on screen.
+
+⚙️ AWS made shared caching available for self-hosted language models. GPU servers can reuse context the model has already processed. The gains depend on how often requests repeat that context.
+
+🏦 Performativ gave existing customers access to portfolio data through ChatGPT and Claude. Staff can prepare client briefings, and the company says the connection applies each user’s existing permissions and logs requests.
+
+🧾 FreshBooks connected small-business accounting data to ChatGPT in read-only mode. Owners can look for overdue invoices and expenses missing receipts, with any corrections made by the owner or bookkeeper in the accounting system.
+
+Key takeaway: The value of AI depends increasingly on how it fits into the work, from reusing computation to keeping data access within existing permissions.
+
+Full analysis: https://news.carni.ltd/en/daily/2026-11-19/
