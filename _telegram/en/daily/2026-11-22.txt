@@ -1,0 +1,15 @@
+AI daily — November 22, 2026
+
+🗣 Sarvam introduced a model for high-volume support and voice conversations. The company estimates a blended price of about $0.15 per million tokens at a three-to-one ratio of input to output tokens. It also reported higher scores on its own conversational-agent tests.
+
+🔒 Signal started restricting screen capture by operating-system AI assistants. It blocks in-app screenshots on iOS 27 and turns on screen security on Android when it detects an attempt to read the display. Detection varies across versions of Android.
+
+⚙️ AWS Quick lets teams build shared workflows in chat. A workflow can combine calculations that follow fixed rules with AI-generated commentary. Work in the web app can keep running after the browser tab closes.
+
+🖥 Microsoft made dedicated-GPU hosting for open models generally available in Foundry. It manages the serving runtime and bills by the hour for each accelerator. Serving costs depend on GPU utilisation and whether requests can reuse work already done.
+
+🏦 Standard Bank and AWS shared results from six generative AI risk assessments. They said the system produced a report in about two hours, compared with roughly two weeks for a traditional manual review. The risk committee still makes the approval decision.
+
+🧾 G-Integrator added PayPal payout reconciliation. Its assistant breaks down a bank deposit into payments, fees and refunds and can draft a journal entry for QuickBooks Online or Xero. Posting requires human approval.
+
+Full analysis: https://news.carni.ltd/en/daily/2026-11-22/
