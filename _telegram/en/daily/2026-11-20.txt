@@ -1,0 +1,15 @@
+AI daily — November 20, 2026
+
+🧠 Fixstars now offers GLM-5.3 on its own servers in Japan under direct contracts. Input costs ¥10.49 per million tokens and output costs ¥210, so answer length can make a material difference to the bill.
+
+🛡️ Pindrop unveiled a tool for investigating possible identity fraud in remote hiring. Live audio and video checks are already available, with résumé screening and applicant tracking integrations planned for early 2027.
+
+🏥 Cognizant launched a service that can start coverage checks, insurer authorization and financial assistance in parallel. The company is targeting a drop in the time from prescription to treatment from about 30 days to under seven.
+
+🛠️ Google released a preview of on-demand tool definitions in the Gemini API. Agents with large catalogs can load full parameter definitions as needed, reducing how much tool information they send up front.
+
+💳 Natural added card collection for AI agents. Customers can pay through a link, and settled funds go into the same wallet businesses use to pay suppliers. The same API supports refunds and reconciliation.
+
+📑 Esker demonstrated how finance teams can investigate supplier payment risks in Microsoft Copilot, open related invoices and start follow-up in Esker. The company left access terms for different customer groups unspecified.
+
+Full analysis: https://news.carni.ltd/en/daily/2026-11-20/
