@@ -1,0 +1,15 @@
+AI daily — November 21, 2026
+
+🧠 Thinking Machines Lab released the weights for Inkling 2 Mini. The developer says it runs through Ollama on Macs with at least 32 GB of memory. In the lab’s experiments, repeated passes helped on some reasoning and long-context tasks.
+
+🛡️ Zscaler says it integrated Claude Mythos 5.1 into a feature that helps analysts connect signals across a possible attack. A limited preview is planned. The company also announced a separate Mistral integration for its European deployment.
+
+🔬 Danaher and Microsoft are developing a shared AI platform for lab instruments. The first commercial application, an assistant for cellular imaging systems, is planned for 2026.
+
+📄 AWS released Textract Core for AI agents. It extracts data from multi-page PDFs, tables, and invoices and flags fields for review. Standard Textract pricing applies.
+
+📊 Finstory launched Reeve for financial reporting. The company says the assistant finds variances, links figures to their sources, and asks the people responsible to explain gaps.
+
+🔎 Guidepoint customers who use Rogo can connect its expert interview library through MCP. When Rogo draws on an interview, it cites the transcript so analysts can check the context.
+
+Full analysis: https://news.carni.ltd/en/daily/2026-11-21/
