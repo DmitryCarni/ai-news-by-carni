@@ -1,0 +1,15 @@
+AI daily — November 24, 2026
+
+🧠 Z.ai introduced GLM-5.4, which runs the same block of layers twice to deepen computation without a proportional increase in parameters. The model launched in Z.ai's own services, with API access and release of the weights deferred pending safety checks.
+
+🛡️ DXC launched a managed code review service for business-critical software built on Claude Mythos. The model flags potential vulnerabilities, and specialists verify the findings and prioritize fixes by business impact. Customers can start with one application.
+
+📅 Levenza announced global availability for its workplace AI agents in Teams, Slack and Outlook. They coordinate meetings, book rooms, submit timesheets and follow up on open tasks. Levenza says it signed more than 300 customers ahead of the wider launch.
+
+⚙️ AWS Strands Labs released five open-weight Strands Decider v2 models. They score predefined choices in one pass, such as which tool to call or which queue gets a ticket. Teams can run the models on their own infrastructure.
+
+💳 Merchant acquirer NEOPAY plans to add ACI Fraud Management to its payment operation. ACI says the system scores risk during the transaction. Results for NEOPAY payments have yet to be disclosed, and the financial impact will depend in part on how often legitimate purchases are declined.
+
+🧾 Flexprice launched Ferry, an AI tool that reads signed contracts, drafts invoices and matches incoming payments. Finance teams decide which actions need approval, and Ferry flags ambiguous contract terms for review.
+
+Full analysis: https://news.carni.ltd/en/daily/2026-11-24/
