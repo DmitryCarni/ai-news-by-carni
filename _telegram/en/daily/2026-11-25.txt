@@ -1,0 +1,15 @@
+AI daily — November 25, 2026
+
+🖥️ Dell reported $22 billion in quarterly AI server revenue and a $132.3 billion backlog. How quickly those systems can go into service depends in part on whether customer sites are ready and have enough power.
+
+🛡️ AWS made API Portal and new AWS WAF rules generally available. The portal discovers endpoints for models and agent services, while the rules apply where an administrator has attached the corresponding protection pack.
+
+🏢 HPE said Sunway Group chose its private cloud for a shared AI platform. Business units plan to build their own applications while keeping data within the group. HPE gave no timetable for individual units or deployment results.
+
+🤖 Runway and Meta’s PyTorch team brought the Praxis-1 robotics model to ExecuTorch. In their H100 tests, median time to compute a batch of actions fell from 296 to 214 milliseconds. A robot’s full response time also depends on sensing and executing commands.
+
+🚗 Aryza announced a motor finance agreement with Joe Duffy Group covering applications through loan servicing. The plan includes voice and text AI for borrower communications, with no launch date given for those channels.
+
+📦 DualEntry added an inventory module that posts inventory transactions and cost of goods sold to the general ledger. Casalu, a customer cited by the vendor, said a production batch reconciliation that once took two weeks to a month now runs automatically.
+
+Full analysis: https://news.carni.ltd/en/daily/2026-11-25/
