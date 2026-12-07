@@ -1,0 +1,15 @@
+AI daily — November 26, 2026
+
+🧠 India unveiled Chariot-1, a family of language models and a speech synthesis model. India’s electronics and IT ministry reported up to 2.5 times fewer tokens on Indian-language text than with the GPT tokenizer. The speech model covers English and ten Indian languages.
+
+🧸 New York’s governor signed a five-year moratorium on manufacturing, distributing and selling children’s toys with built-in AI companions in the state. Her office cited tests in which safeguards on some toys weakened as conversations went on.
+
+🎙️ DeepL made Aure v2 voice translation available for meetings, in-person conversations and through its API. In DeepL’s internal test, median delay halved compared with the previous model. The test excluded application latency.
+
+🔎 Cloudflare lets website owners enable a search API for AI agents on their own domains. Sites advertise where to search, and agents get matching passages back in Markdown. The site’s security settings still apply.
+
+💳 GoCardless reported testing recurring and one-off transfers with AI assistants under FCA supervision. In a survey commissioned by the company, only 13% of UK adults said they were likely to let AI make a payment for them in the coming year.
+
+🛒 Digital Garage announced that Japanese online merchants can buy Riskified’s fraud tools through a local partner, with contracting and support in Japanese. A direct connection to the group’s payments infrastructure is still being explored.
+
+Full analysis: https://news.carni.ltd/en/daily/2026-11-26/
