@@ -1,0 +1,15 @@
+AI daily — November 23, 2026
+
+⚡ Applied Digital announced an 18-year lease for 150 MW of computing capacity with a major cloud provider. Delivery is expected to begin in the first half of 2028, subject to construction milestones, power arrangements and approvals.
+
+🔐 OpenRouter said it removed three providers and withdrew zero-data-retention eligibility from 125 endpoints. That count includes routes excluded as a precaution.
+
+🩺 John Snow Labs made clinical record review models available to existing customers for deployment in their own environments. The models return structured answers and probability scores that can help route uncertain cases to a specialist.
+
+🛠 OpenHands added job visibility controls to Agent Canvas and, where supported, tools to view and edit data saved between runs. If another run updates the store first, the interface prompts the operator to reload before saving an edit.
+
+📊 Expensify added AI explanations to its expense dashboards. The assistant can explain rising costs, report processing delays and recurring policy violations, and users can open the underlying transactions to check its explanation.
+
+💳 Natural announced that voice AI agents can hand off a live call to a payment agent to accept a card. The integration requires a compatible phone system and checks that the merchant's systems do not record card details.
+
+Full analysis: https://news.carni.ltd/en/daily/2026-11-23/
