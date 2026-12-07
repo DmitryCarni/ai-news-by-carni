@@ -1,0 +1,15 @@
+AI daily — November 27, 2026
+
+🧠 Sber published weights for two GigaChat 4 models. Both support tool use and context windows of up to one million tokens. How reliably they connect details across long documents depends on the task.
+
+🛡️ Coforge added AI agents to Nuuron to help fix vulnerabilities. The company says staff review recommendations, approve high-risk actions and handle exceptions.
+
+📱 ApexFlow launched Nuvvo for buying mobile app ads through open auctions and private marketplaces. The company says it uses AI to match ads to placements, adjust prices and route demand.
+
+🖥️ Netweb launched Skylus Workspaces, combining virtual desktops, containerised environments and access to GPUs. Customers can deploy it on their own infrastructure or in a private cloud.
+
+🏦 First Abu Dhabi Bank launched FAB First in the UAE. The bank says customers can review spending, make payments and transfer money through AI chat. Its announcement did not specify how customers confirm transactions.
+
+🧾 Aira announced an assistant for Visma Spiris that uses invoice history to flag customers whose buying patterns have changed. Spiris users were invited to register for an early-access code.
+
+Full analysis: https://news.carni.ltd/en/daily/2026-11-27/
