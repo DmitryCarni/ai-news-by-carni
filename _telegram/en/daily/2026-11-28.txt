@@ -1,0 +1,15 @@
+AI daily — November 28, 2026
+
+🧠 Liquid AI released d1.3-ultra for ranking options and extracting data. It tied for first in an Artificial Analysis benchmark, where the estimated cost of running the benchmark tasks was about 60% lower than for Bison 31B.
+
+🛡️ The FDIC opened a consultation on how bank IT exams should assess AI agents. It asks which safeguards make sense during pilots and which matter once agents are in production. Existing requirements remain in force.
+
+💻 Lablup released AI:GO 2.0 with a local agent that can read and modify files in a folder the user shares. Lablup says the app asks for approval each time before sending, deleting, placing an order or making a payment.
+
+🧰 Railtown AI announced a tool that compares models using records of real agent runs. Teams could use it to assess which operations can move from the cloud onto a device. Developer access is due later.
+
+🏦 TrueLayer presented pilot results in which, according to the company, a Papa Johns AI agent helped place an order and paid from a previously linked bank account. The bank checked the debit against the customer's limits. No wider rollout date was announced.
+
+🛒 Paymove unveiled a BLIK integration that lets AI assistants find a product or booking slot and prepare a payment. The customer confirms it in their banking app. BLIK says the integration is available at more than 2,000 locations. Purchase volumes are undisclosed.
+
+Full analysis: https://news.carni.ltd/en/daily/2026-11-28/
