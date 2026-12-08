@@ -1,0 +1,15 @@
+AI daily — November 30, 2026
+
+🖥️ NVIDIA said it and its partners plan to deploy more than 200,000 Blackwell and Rubin GPUs in Israel. Capacity for model training and inference is scheduled to come online in phases through 2030.
+
+🛡️ Anthropic moved pretraining for its next model from November to January, a delay of at least six weeks. It also announced a separate experiment that adds a two-week wait before using newly trained frontier models to advance the capabilities of future models.
+
+📝 AWS announced cloud editors for documents, spreadsheets, and slides where AI agents can suggest tracked edits and link to the data behind proposed updates. Customer previews are planned for December and January.
+
+⚙️ AWS added x86-64 support to AgentCore Runtime v2 in supported Regions. The company says agents can keep their x86 libraries and binaries without an ARM64 rebuild, while sessions remain hardware-isolated.
+
+📊 Crypto exchange Phemex said it began rolling out an AI assistant that analyzes markets, drafts orders, and tests supported strategies on historical data. An order proposed in chat requires explicit user confirmation before submission.
+
+💳 AWS introduced payment APIs for shopping agents that work with Stripe, PayPal, or Amazon Pay. Shoppers approve the exact items and total, then enter payment details in the provider’s form.
+
+Full analysis: https://news.carni.ltd/en/daily/2026-11-30/
