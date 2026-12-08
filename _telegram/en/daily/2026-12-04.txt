@@ -1,0 +1,15 @@
+AI daily — December 4, 2026
+
+🧠 Alibaba released the weights of Qwen4-35B-A3B under Apache 2.0. It takes text, images and video as input, returns text and supports a context window of roughly one million tokens.
+
+🔎 The UK AI Security Institute found that newer models can solve harder tasks without showing their reasoning. The institute says the tests cannot establish overall risk in real deployments.
+
+🏥 Google released open-weight MedGemma 2. The company describes apps that retrieve authorized patient records and cite local hospital protocols so clinicians can check the answer.
+
+🏗️ AWS and Anthropic brought Claude through Bedrock to customer data centers. Amazon says prompts and responses are processed on site, with AWS operating the dedicated infrastructure.
+
+🏦 Oscilar says Tangerine Bank now uses its platform for onboarding checks and some credit underwriting workflows. The announcement leaves open which AI agents the bank is using.
+
+💸 Noah and Catena launched a platform that lets AI agents prepare and submit payment instructions. Company rules determine which payments can proceed and which go to a person for review.
+
+Full analysis: https://news.carni.ltd/en/daily/2026-12-04/
