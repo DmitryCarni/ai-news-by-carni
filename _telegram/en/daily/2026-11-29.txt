@@ -1,0 +1,15 @@
+AI daily — November 29, 2026
+
+🤖 UBTECH unveiled Walker S3, an industrial humanoid for jobs including sorting, parts feeding and quality inspection. The company claims up to eight hours of operation per session and battery swaps without a shutdown.
+
+🔐 Google expanded automatic approval in Antigravity. The agent can make edits the mode considers safe in other version-controlled repositories and, under certain conditions, create files outside the current project.
+
+🧠 Qwen Code Desktop retains access to the original workspace’s memory when a task moves into a separate Git worktree. That helps developers run tasks in parallel without repeating the same project context.
+
+⚙️ DeepSeek updated its library for communication between Huawei Ascend accelerators. Some operations can now run without the HCCL runtime, and certain reductions can produce repeatable results within a session.
+
+📒 Whiz Consulting says it has rolled out accountant-led automation for client bookkeeping. Rules match routine transactions, while accountants investigate discrepancies. The company’s announcement included no measured savings.
+
+🧾 Slate added overseas travel expense reports to its Pro plan for Israeli businesses. AI extracts details from documents, and the service applies limits for the year of travel and exchange rates for the payment dates.
+
+Full analysis: https://news.carni.ltd/en/daily/2026-11-29/
