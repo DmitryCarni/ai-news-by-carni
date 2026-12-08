@@ -1,0 +1,15 @@
+AI daily — December 3, 2026
+
+💬 Koah and Sail Research launched a program that uses ad revenue to cover eligible AI computing costs. It starts by invitation for US consumer apps with mostly US traffic, and coverage is subject to usage limits and program terms.
+
+🔐 LexisNexis announced that its AI agent detection signals are available to healthcare organizations. The signals help classify who is interacting with a service. The company describes linking agents to verified people as ongoing work.
+
+🛍️ Threedium showed shoppers changing a product by voice, seeing the result in 3D, and adding it to their cart in chat. The company says the options are tied to actual product components. Beta access is rolling out gradually.
+
+☁️ SAS and HPE introduced two ways to deploy AI agents on private cloud infrastructure. One brings analytics and agent management onto a shared platform. The other lets agents retrieve information from large collections of unstructured data.
+
+🚗 LUMIQ made its claims platform available to insurers in North America and EMEA. It runs in the insurer’s own AWS environment. LUMIQ says its agents check documents and cite the policy clause behind a decision.
+
+🧾 Payhawk expanded its finance agent. The company says it reads receipts, assigns accounting codes, approves expenses within policy, and routes exceptions to staff. Changing a supplier’s bank details requires a second approval.
+
+Full analysis: https://news.carni.ltd/en/daily/2026-12-03/
