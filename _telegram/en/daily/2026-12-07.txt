@@ -1,0 +1,15 @@
+AI daily — December 7, 2026
+
+🔬 FrontierExperiment asks AI systems to design a lab experiment, write its protocol and interpret the raw data. According to Chenru Duan, who introduced the benchmark, the top agent cleared all three stages on four of the 100 records.
+
+🛡️ The tech trade group ITI wants a future US federal AI safety law to require independent assessments of safety practices at developers of the most capable models that could pose catastrophic risks.
+
+📱 Meta has made its Muse personal agent available to adults in the EU. The company says Muse can keep working after the app closes and asks for approval before sending an email or making a purchase.
+
+⚙️ The Linux Foundation announced Meta’s contribution of Velox and plans for a foundation to give the project vendor-neutral governance. Velox provides reusable data processing components for analytics and AI workloads.
+
+🏦 AlphaSense says its AI research platform has been rolled out across Deutsche Bank’s Investment Bank and Corporate Bank. Front-office staff are expected to use it to work with financial data, private-company research and expert interviews.
+
+📋 Caseware added an agent builder to Verity and a tool that drafts audit checklist answers with links to supporting documents. Reviewers can accept, edit or reject the suggestions.
+
+Full analysis: https://news.carni.ltd/en/daily/2026-12-07/
