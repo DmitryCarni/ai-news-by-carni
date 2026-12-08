@@ -1,0 +1,15 @@
+AI daily — December 2, 2026
+
+🎙️ Google introduced Gemini 4 models for live conversation and speech translation. The company says the conversation model starts speaking in 0.39 seconds and the initial wait for translation has dropped below two seconds.
+
+🔐 The NSA urged U.S. National Security Systems to move faster on post-quantum cryptography after disclosures from AI developers. The agency did not name the companies or the affected algorithms.
+
+🎥 Rival Technologies launched follow-up questions for video responses inside surveys. The AI uses what the participant said to ask for more detail when an answer falls below a threshold set by the researcher.
+
+🛠️ Caylent announced a managed service for running AI agents on AWS. It handles model upgrades and checks how agents perform against the customer’s own evaluations.
+
+🩺 Waterdrop said its AI assistant helped arrange policies with nearly RMB 50 million in quarterly premiums. The figure comes from the company’s unaudited results.
+
+📋 Esker introduced a way to tailor finance agents to internal policies. In its customer credit example, the agent flags accounts for review and analysts retain decisions that require professional judgment.
+
+Full analysis: https://news.carni.ltd/en/daily/2026-12-02/
