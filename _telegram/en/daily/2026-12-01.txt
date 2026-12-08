@@ -1,0 +1,15 @@
+AI daily — December 1, 2026
+
+🎞️ Mistral released Clipstral, an open-weight model that lets users search images and video with a written description or a reference image. Organizations can build the search index alongside a private media archive.
+
+🔐 Akamai announced Agent Security, which it says can discover AI agents across platforms, show what resources they can reach and flag excessive permissions. The company plans to start sales in the first quarter of 2027.
+
+🛠️ Honeycomb made its AI reliability agents generally available. Some answer engineers’ questions on demand, while others work toward a team-defined goal in the background. Findings link back to the relevant queries, traces or deployments.
+
+🔌 Choreo Labs launched Choreo Cloud on AWS and in AWS Marketplace. It connects existing enterprise APIs to AI agents through MCP and provides separate access rules and an audit trail for each agent.
+
+💳 FICO combined its fraud controls with a model that assesses a sequence of transactions against a customer’s usual behavior. The customer profile draws on activity across channels, and financial institutions can apply their own rules and thresholds.
+
+🧾 Duebird launched software that brings terms from signed contracts into billing and drafts payment reminders. A finance team member confirms how incoming payments are allocated across invoices.
+
+Full analysis: https://news.carni.ltd/en/daily/2026-12-01/
