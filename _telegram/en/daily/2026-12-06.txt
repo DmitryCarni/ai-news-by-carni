@@ -1,0 +1,15 @@
+AI daily — December 6, 2026
+
+🤖 Hang Feng announced a one-year deal to supply Advance JV with training data for construction robots. Payment for the initial $1 million order depends on delivery and acceptance. The data includes demonstrations of construction tasks and sensor readings.
+
+🛡️ FlexRule introduced Themis to govern enterprise AI agents. The company says it checks policies while an agent is running, taking into account the context, the decision and the resulting action.
+
+👥 LayerX introduced an agent that turns employee corrections into instructions for future tasks. Staff can share the resulting routines with colleagues. LayerX already uses the agent to prepare materials and plans a gradual rollout to existing customers.
+
+🖥️ neoAI updated its platform for customers’ own GPU servers with multi-step workflows and routing to specialist assistants. The model can decide when to search internal material, while scanned documents can be read and files generated on-site.
+
+💳 Ard Credit says it now uses AI scoring for credit-line decisions in Ard App. The lender expects faster decisions and better access for customers with limited credit histories. Its announcement gave no comparative results from the rollout.
+
+📈 Webull Japan added limit order preparation through ChatGPT and Claude. Customers can review the order details and must make the final decision in the brokerage app before the order can proceed to execution.
+
+Full analysis: https://news.carni.ltd/en/daily/2026-12-06/
