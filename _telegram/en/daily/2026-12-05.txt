@@ -1,0 +1,15 @@
+AI daily — December 5, 2026
+
+🧠 Fujitsu began customer trials of PHOTON. In its own test, the company reported an 11.4-fold throughput gain for one converted model on texts of about one million tokens. The test had a 90% cache hit rate.
+
+⚖️ The US Justice Department issued guidance for prosecutors assessing corporate oversight of superintelligence. It highlighted limits on agent authority, monitoring the effects of agent actions, and readiness for independent testing.
+
+🌐 Zhone opened trials of an AI platform for fiber network operators. It answers questions using documentation and live equipment data. Network changes require explicit approval and are recorded in an audit log.
+
+🛠️ Google's public preview lets Gemini applications update instructions and available application functions mid-conversation while keeping earlier turns cached. The application still checks permission before each action runs.
+
+🔎 AiPrise and TaskUs announced a partnership for customer verification across markets. The proposed workflow has AI gather evidence and run initial checks, with analysts reviewing exceptions. The announcement gave no deployment results.
+
+💳 Vic.ai connected transactions from its updated corporate card to the existing ERP workflow for supplier invoices. AI matches receipts to purchases and suggests ledger codes. A finance employee initiates every posting.
+
+Full analysis: https://news.carni.ltd/en/daily/2026-12-05/
