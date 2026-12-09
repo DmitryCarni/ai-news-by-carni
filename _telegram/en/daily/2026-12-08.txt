@@ -1,0 +1,15 @@
+AI daily — December 8, 2026
+
+🎨 Google introduced Nano Banana 3 and began rolling it out in Gemini and on the paid Gemini API tier. Google says the model can separate backgrounds, objects and text, and the API and Google Flow can return SVG files with editable text.
+
+🔐 Immuta introduced temporary data access for AI agents. The company says an agent keeps its own identity, receives only the employee permissions allowed for the task and loses that access when the work ends.
+
+🚘 Guidewire launched Concierge for auto and homeowners claims intake. It takes reports by voice or chat in 35 languages, and policyholders can ask to speak to a person at any point.
+
+☁️ Nebius and Cloudflare plan to bring load balancing, automatic traffic rerouting and application and API protections into Nebius Cloud. The partners gave no launch date for the integration.
+
+🏦 The Bank Policy Institute proposed principles for AI agents accessing bank accounts. They call for bank-authorized channels, customer control over revoking access and tighter safeguards for transfers than for information requests.
+
+🧾 QuickBooks became generally available in the U.S. through Claude Marketplace. Claude can propose changes during a reconciliation, Intuit validates them, and changes are posted after the user approves them.
+
+Full analysis: https://news.carni.ltd/en/daily/2026-12-08/
