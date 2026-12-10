@@ -1,0 +1,15 @@
+AI daily — December 9, 2026
+
+🚗 WeRide unveiled GENESIS 2.0, a world model that simulates several outcomes from the same driving situation so engineers can compare maneuvers. The company checks how realistic the simulations are against real driving data.
+
+🛡️ HP announced Wolf for AI. It plans to put each AI agent in a separate hardware-isolated micro virtual machine and give IT teams control over data and network access. The commercial release is planned for 2027.
+
+🎨 Canva began rolling out Cora. The assistant can create a landing page, social posts and a marketing email in one conversation, with copy, images and layouts people can edit in Canva.
+
+🧩 The Eclipse Foundation opened a beta registry for AI agent components. Teams can look up who published a component, which version they’re reviewing and which organizations have approved it.
+
+🏦 Jack Henry added AI drafting for suspicious activity reports. The company says the first draft of the narrative takes about 30 seconds. Financial crime staff review the text and decide what to file.
+
+📊 Lensing added chat, on-demand dashboards and seven AI agents to its finance ERP. The database calculates the figures, and users can trace results back to the underlying transactions. The vendor-bill agent sends exceptions for review.
+
+Full analysis: https://news.carni.ltd/en/daily/2026-12-09/
