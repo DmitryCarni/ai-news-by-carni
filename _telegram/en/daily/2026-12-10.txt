@@ -1,0 +1,15 @@
+AI daily — December 10, 2026
+
+🤖 Black Forest Labs announced its acquisition of mimic robotics and formed a robotics division. It plans to deploy complete systems for manufacturers and offer control models to robot developers.
+
+🛡️ Neo Security made plain-language rules for blocking AI agent actions and a search tool for investigating agent sessions available to customers. On-device enforcement remains in early access.
+
+🎧 TaskUs is testing DeepL Voice on live support calls in the US and Europe. It translates both sides of the conversation while the representative handles the case.
+
+🌐 Opera announced WebMCP support in four browsers. Its assistants can use tools declared by the open page, with actions that change the page asking for permission on each call by default.
+
+🏦 Entersekt added controls for AI agent activity to its banking products. For a risky operation, a bank can ask the customer to approve it outside the session controlled by the agent.
+
+📊 NEO3 began offering Odoo implementations through Cadence. The consultancy says the platform links recommendations to information customers have confirmed and validates legacy data before loading it.
+
+Full analysis: https://news.carni.ltd/en/daily/2026-12-10/
