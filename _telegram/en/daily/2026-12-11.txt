@@ -1,0 +1,15 @@
+AI daily — December 11, 2026
+
+🧪 Ai2 says pretraining the next Olmo took 17.8 days on 3,072 Google accelerators. The team matched results across two training setups before scaling up. Post-training is still underway.
+
+🔐 Hyland and AWS tested a prototype for revoking permissions from running AI agents. The developers say it passed all 11 acceptance checks. A permission check before each tool call can block the next operation after authorization is withdrawn.
+
+🧩 Google began rolling out its workplace Gemini agent globally. Employees can start multistep tasks in Gmail, and teams can try configuring agents called minis for recurring work such as weekly sales pipeline reports.
+
+📣 KNOREX says five customers are trialing its MCP server to connect their own AI agents to ad buying and campaign management. The company disclosed how many customers are involved. The impact on costs and campaign performance remains open.
+
+💳 SaveLend announced a partnership with Exaloan. A vehicle advised by Exaloan plans an initial investment of about SEK 56 million in loans originated through SaveLend. The partners say loan-level AI assessments help select and monitor assets.
+
+📦 VAI introduced Atlas, a mobile AI assistant for accessing ERP data. The company says warehouse staff can check inventory on the floor and sales reps can pull up order information during a customer meeting.
+
+Full analysis: https://news.carni.ltd/en/daily/2026-12-11/
