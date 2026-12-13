@@ -1,0 +1,15 @@
+AI daily — December 12, 2026
+
+🎬 OpenAI introduced GPT‑6.3 Astra, which analyzes sound and motion directly. A persistent mode in Codex and the Responses API can work on one task for hours and try a different approach.
+
+🛡️ Maryland declared an emergency after cyber incidents state officials linked to AI. Taking its unemployment portal offline paused applications through the site. The Associated Press described the use of AI as suspected.
+
+📅 Claude Duet left research preview and dropped its waitlist in more than 150 countries. The assistant can check connected email and calendars on its own. Default enablement for Team is set for December 17.
+
+🖥️ Roman AI launched an inference cloud that, according to the company, uses GPUs to process inputs and SambaNova chips to generate answers. Applications reach both stages through one endpoint.
+
+🏦 Feedzai and Ciklum announced a joint offering that links account-opening checks with later transaction monitoring. It initially targets banks preparing to replace legacy onboarding systems.
+
+📊 Dun & Bradstreet brought company data to Databricks Genie for Financial Services. Customers who license the data directly can use the D‑U‑N‑S identifier to match it to their own counterparty records.
+
+Full analysis: https://news.carni.ltd/en/daily/2026-12-12/
