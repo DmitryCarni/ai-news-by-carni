@@ -1,0 +1,15 @@
+AI daily — December 13, 2026
+
+🧮 OpenAI published 12 math preprints and Lean challenges for checking selected statements. Mathematician Andrew Sutherland reported that two extended Riemann hypothesis challenges passed his checks. Whether the formal statements cover all the manuscript’s claims remains a separate question.
+
+🛡️ The White House directed US civilian agencies to use AI for cyber defense where authorized, appropriate, and effective. The memorandum gives agencies 30 days to inventory internet-facing systems and 90 days from its date to assess their risks.
+
+🇹🇷 Türkiye opened access to BİLGE models that organizations can run on their own servers. The family includes two base models with a tokenizer designed for Turkish and a separate model for Turkish–English translation.
+
+⚙️ Cloudflare open-sourced Infire, an engine that processes a prompt on one server and generates the response on another. The company reported speed gains at high concurrency in its own test configuration.
+
+🍽️ LiveFlow’s co-founder introduced Nara, an AI finance service for restaurants. He says it answers questions about purchasing, staffing, and expansion by message, with accountants and analysts supporting customers alongside the AI.
+
+📊 Numerix released Fincad 2027.0 with curve validation, market scenario generation, and materials for language models. A separate MCP server that would give AI agents access to information about the methods is still in development.
+
+Full analysis: https://news.carni.ltd/en/daily/2026-12-13/
