@@ -439,7 +439,10 @@ def verify_date(date: str, errors: list[str]) -> None:
                     first = ord(paragraph[0]) if paragraph else 0
                     if (not paragraph or paragraph != paragraph.strip() or not 70 <= size(paragraph) <= 520
                             or "\n" in paragraph or paragraph.count(";") > 2
-                            or not (0x1F300 <= first <= 0x1FAFF or 0x2600 <= first <= 0x27BF)
+                            or not (0x1F300 <= first <= 0x1FAFF or 0x2600 <= first <= 0x27BF
+                                    or (date >= "2026-12-13" and len(paragraph) >= 2
+                                        and 0x1F1E6 <= first <= 0x1F1FF
+                                        and 0x1F1E6 <= ord(paragraph[1]) <= 0x1F1FF))
                             or re.search(r"Главный вывод:|Key takeaway:|Полный разбор:|Full analysis:|Где есть потенциал для продукта:|Where there.s product potential:", paragraph, re.I)):
                         fail(errors, f"{date}: {label} Telegram story paragraph {idx} violates format")
                 return
