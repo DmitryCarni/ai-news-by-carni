@@ -1,0 +1,17 @@
+AI daily — December 14, 2026
+
+🏭 Tristar AI unveiled industrial vision models that it says can transfer knowledge about materials across production lines. The company reports a 25% reduction in scrap across seven press lines at one automotive supplier.
+
+🔐 Engineersmind launched PollenX for businesses in regulated industries. The company says the system masks personal information before requests reach the model and provides document references and an audit trail for answers.
+
+⚖️ Clarra released AskClarra, a legal AI assistant that can assemble a chronology from case records, then use it alongside billing information to draft a demand letter in the firm's own template.
+
+🛠 Stag raised $10.2 million to develop a platform that simulates the impact of code changes before deployment. Engineers and AI agents can see which services might lose access if a proposed network rule takes effect.
+
+💳 US financial institutions surveyed by Alloy ranked account takeovers and scams involving transfers authorized by victims as the most common forms of fraud. While 92% reported improvements from AI or machine learning, the survey cannot establish the value of losses prevented.
+
+🧾 NumbersGame connected Gmail and Outlook to accounting tasks and a client portal. Claude sorts emails into open items and drafts replies. The company says accountants must approve outgoing messages and proposed ledger changes.
+
+Key takeaway: AI can save time across several stages of a workflow by reusing information teams have already gathered. That makes it increasingly valuable to verify the original facts and anticipate the consequences of proposed actions.
+
+Full analysis: https://news.carni.ltd/en/daily/2026-12-14/
