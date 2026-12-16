@@ -1,0 +1,17 @@
+AI daily — December 15, 2026
+
+🎬 uRun opened a public preview of LTX-2.5. Developers can change a scene with a new text prompt while the model continues generating video. The platform says it streams video with audio at 540p and up to 24 frames per second.
+
+🔐 Salt Labs researchers persuaded all 20 major-brand chatbots they tested to step outside their assigned roles. They obtained internal instructions and got bots to perform unrelated tasks. None of the tests exposed customer data or enabled a harmful action.
+
+📞 Invoca added up to 50 simulated buyer conversations per test in Agent Studio. Marketers can identify mistakes before an AI sales agent handles live calls and inquiries, then compare the effectiveness of different follow-up strategies once it goes live.
+
+⚙️ Rafay brought third-party prompt and response checks into Token Factory's routing layer. Cloud operators can assign different security providers to individual customers and apply common policies across self-hosted and external models without changing application code.
+
+💳 AppZen and Mastercard are expanding their partnership on AI audits of corporate card spending. At T.D. Williamson, an out-of-policy airfare can surface as the transaction posts. The company's treasurer says there is often still time to exchange the ticket and reduce the cost.
+
+🧾 Procare introduced two AI agents for childcare payments. One helps administrators reconcile deposits across multiple reports. The other recommends how to handle late payments. Staff approve reminders to families and retain authority over billing decisions.
+
+Key takeaway: Early checks have practical value when there is still time to correct a sales agent's response, change a booking or investigate a payment before contacting a customer.
+
+Full analysis: https://news.carni.ltd/en/daily/2026-12-15/
