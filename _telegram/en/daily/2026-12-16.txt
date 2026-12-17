@@ -1,0 +1,17 @@
+AI daily — December 16, 2026
+
+🎓 The Linux Foundation announced plans for the SHARE Alliance to develop an open standard for AI skills. Earning a proposed credential would require people to demonstrate what they can do with AI. Completing a course alone would fall short.
+
+🛡 WitnessAI introduced Witness Intent, a language model for overseeing employee and AI agent behavior. The company says customers can write rules for different roles in everyday language, and the platform records which rule prompted each decision.
+
+🏥 Perspecta added Care Concierge, a voice AI assistant, to its provider directory. It can call a clinic to arrange an appointment and uncover problems along the way, such as an outdated number or a physician who has stopped taking new patients.
+
+⚙️ Mitratech says its ARIES agents ran more than 500 workflows on live data in a few weeks. In one example, agents help turn a supplier questionnaire finding into a proposed risk register entry and draft mitigation steps for a person to approve.
+
+📊 Seven companies joined forces to develop criteria for verifying AI-assisted financial calculations. In a BDO survey cited by the coalition, fewer than half of finance leaders had the documentation and procedures to substantiate every financial result produced with AI.
+
+💼 Paychex brought WISE to Claude. Customers with an eligible subscription can prepare workforce summaries and schedule recurring tasks in chat. Their Paychex roles still determine which employee records they can access.
+
+Key takeaway: As AI takes on more steps in a workflow, it becomes increasingly important to trace where the data came from, who could use it and who approved the result.
+
+Full analysis: https://news.carni.ltd/en/daily/2026-12-16/
