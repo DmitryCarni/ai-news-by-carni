@@ -1,0 +1,17 @@
+AI daily — December 17, 2026
+
+🎧 femtoAI announced the availability of its SPU-150 processor for on-device AI in earbuds and smart glasses. The company says wake word detection draws less than 300 microwatts, allowing more demanding audio processing to remain idle until a command arrives.
+
+🛡 Netzilo brought its security sensor inside the Claude Cowork virtual machine. The company says conventional security tools on the host can miss some agent activity. Administrators can test new response rules against recordings of previous sessions.
+
+🦷 Oryx opened its dental practice analytics assistant to everyone on the Oryx AI plan at no extra charge. Staff can identify patients due for a checkup and contact them through the software. A voice receptionist designed to manage appointments is still in beta.
+
+🔀 Kong introduced automatic AI model selection based on the task and the prices a customer pays. Routing is in private beta, while centralized access policies are generally available. The gateway denies a request if it cannot evaluate the applicable policy.
+
+🏦 J.P. Morgan brought more than 25 AI agents into one assistant for financial advisors. They suggest reasons to contact clients each morning and help prepare summaries and follow-up actions after meetings. The assistant tracks unfinished work across sessions.
+
+📊 Solver announced tools for connecting business data and analyzing variances during the monthly close, with access promised for December 18. AI findings link back to the underlying reports and require human review before moving forward.
+
+Key takeaway: As AI gets closer to everyday business operations, it becomes increasingly important to know what evidence supports a decision, what the agent can do and who reviews the result.
+
+Full analysis: https://news.carni.ltd/en/daily/2026-12-17/
