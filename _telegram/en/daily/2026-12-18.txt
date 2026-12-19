@@ -1,0 +1,17 @@
+AI daily — December 18, 2026
+
+🖥 Darkbloom opened the public beta of its marketplace for spare computing capacity to run AI models. The company and AMD have demonstrated encrypted text inference on Ryzen AI Halo. Integration with the live network is planned for 2027.
+
+🔍 Pulse launched Evals to test document AI against customers’ own records. Companies can give more weight to numerical accuracy and table cell placement, compare two configurations and block an update if performance declines.
+
+📋 Sedin released EAM360 Inspect. AI converts paper forms and existing files into mobile inspection templates, flags uncertain questions and leaves the draft for human approval. Crews can record readings and attach photographs offline.
+
+🏢 Vectara and Lenovo are preparing to run AI agents inside customer data centers. At CES 2027, three agents are scheduled to investigate an equipment failure using decades of engineering records and submit a proposed remedy with supporting evidence for an engineer to review.
+
+🏦 Indecomm added Genius AI to its home equity lending services. AI processes documents, calculates qualifying income and prepares recommendations. The company reported a 52% reduction in underwriting turnaround at one bank in an engagement that included a dedicated specialist team. The lender retains the final decision.
+
+📊 BDO Czech Republic is expanding its use of audit agents through the Alwin cloud platform. Its specialists have already built more than 35 agents. DataSnipper says one procedure now takes about an hour instead of ten, with results in Excel linked to the original evidence.
+
+Key takeaway: In lending, auditing and equipment inspections, AI is taking on data preparation and repetitive checks. Specialists retain the ability to examine the evidence and make the final judgment.
+
+Full analysis: https://news.carni.ltd/en/daily/2026-12-18/
