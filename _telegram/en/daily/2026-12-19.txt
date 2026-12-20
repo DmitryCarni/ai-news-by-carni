@@ -1,0 +1,17 @@
+AI daily — December 19, 2026
+
+⚡ Callosum has reserved production capacity for Kelvin inference racks, with initial deployments planned for 2028. In one simulated workload, Normal Computing reported more than ten times the output tokens per megawatt of an NVIDIA GB300 NVL72 rack. The result still awaits validation on deployed hardware.
+
+🔐 Palo Alto Networks announced plans to acquire Clutch Security. Its technology can trace the systems an AI agent can reach through its own identity, service credentials and permissions delegated by employees. Palo Alto Networks plans to integrate it into Prisma AIRS after the deal closes.
+
+📱 Vesper released an app for controlling Claude Code and Codex on a Mac from an iPhone. Sessions waiting for a response move to the top of the list. Users can jump into the terminal or open the remote desktop to handle a graphical prompt.
+
+🧾 Clockchain introduced Blackbox to help verify AI agent activity. Its public blockchain records timestamped digital fingerprints while companies can keep detailed logs and communications in their own storage. Developers can try the tools through MCP on a public testnet.
+
+💰 Helport AI reported that more than 300 AI agents are handling collections for a Southeast Asian fintech client. For accounts 16–30 days overdue, the company reported a collection rate of 6.96% from December 1 to 9, compared with 6.51% for the strongest human-staffed vendor.
+
+🏥 Eligible connected AI agents to its medical billing documentation and sandbox APIs through MCP. Agents can help test workflows from claim submission to remittance processing. Eligible says agents cannot access live protected health information or send transactions to payers.
+
+Key takeaway: As AI takes on more independent work, it becomes increasingly valuable to establish what agents were authorized to do, what they actually did and which outcomes can be verified.
+
+Full analysis: https://news.carni.ltd/en/daily/2026-12-19/
