@@ -1,0 +1,17 @@
+AI daily — December 20, 2026
+
+🖥 Sharon AI secured a $400 million credit facility from Brookfield backed by GPUs and future payments under signed computing contracts. The company expects to use the same financing approach as it expands its infrastructure.
+
+👥 Fusemachines added AI usage analytics to HireFoundry.ai. Recruiting managers can track how often teams use live interview assistance and automated résumé scoring, then compare AI consumption with recruiting activity.
+
+👕 Xmax AI introduced X2.2 for changing outfits, characters and backgrounds in live video. The developer reports about 200 milliseconds of latency. Users can switch entire outfits during a virtual try-on without reconnecting.
+
+🚚 Freight Technologies opened Fleet Rocket shipment data to compatible AI applications through MCP. Dispatchers can retrieve a shipment’s location and estimated arrival time while existing access permissions remain in place and every query is logged.
+
+🧾 Japan’s freee has begun connecting ChatGPT and dots to its accounting software. Users can record transactions and review their 2026 books. Tax return preparation is planned for mid-January 2027 or later and will require a paid subscription.
+
+📊 The Supermetrics plugin for ChatGPT for Marketing lets marketers compare campaigns and adjust budgets in one conversation. New campaigns start paused, and administrators can require human approval before changes take effect.
+
+Key takeaway: As AI assistants get closer to executing business decisions, companies need visibility into the data behind each action, the permissions involved and who approves the outcome.
+
+Full analysis: https://news.carni.ltd/en/daily/2026-12-20/
