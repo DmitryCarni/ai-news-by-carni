@@ -1,0 +1,17 @@
+AI daily — December 21, 2026
+
+🎬 The Biological Computing Co. unveiled mischief 2. In company tests, the model generated a five-second video with synchronized audio in four seconds on eight NVIDIA H100 GPUs. The announced price is ten cents per clip. Experiments with living neurons inspired the optimization.
+
+⏳ Three quarters of respondents in an Alteryx survey said AI made them more productive. US participants also estimated that they spent an average of 6.5 hours a week correcting and editing AI output, compared with 4.5 hours in the UK.
+
+👁️ AEYE Health and Tanner Health are expanding retinal screening for patients with diabetes. According to the developer, AI enables a one-minute screening during a routine primary care visit. Clinicians can discuss the result and arrange a referral on the spot.
+
+🖥️ Unisys is integrating ManageEngine IT controls into its AI-enabled service delivery platform. The partners plan to work on privileged access controls, vulnerability management and cloud spending analysis.
+
+📊 HashKey and HKUST researchers asked 480 AI agents to assess ten digital asset scenarios for 2027. The models assigned an average probability of 63.3% to closer ties between traditional finance and crypto, versus 43.9% for the commercialization of payments between AI agents.
+
+🚌 Rydflow customers can buy Linxup AI dash cameras and fleet monitoring tools at a discount without a separate vendor review. Operators can use the footage to document road incidents and challenge disputed insurance claims.
+
+Key takeaway: Generating another version can cost very little. The economics also depend on how much work remains before someone can use the result.
+
+Full analysis: https://news.carni.ltd/en/daily/2026-12-21/
