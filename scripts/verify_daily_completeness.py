@@ -437,9 +437,32 @@ def verify_date(date: str, errors: list[str]) -> None:
                     fail(errors, f"{date}: {label} Telegram must contain exactly six news paragraphs")
                 for idx, paragraph in enumerate(stories, 1):
                     first = ord(paragraph[0]) if paragraph else 0
+                    # Extra Unicode Emoji_Presentation ranges used by the local Wrapup
+                    # validator. Keep the separate, date-scoped two-indicator flag rule.
+                    extra_emoji_presentation = (
+                        0x231A <= first <= 0x231B
+                        or 0x23E9 <= first <= 0x23EC
+                        or first == 0x23F0
+                        or first == 0x23F3
+                        or 0x25FD <= first <= 0x25FE
+                        or 0x2B1B <= first <= 0x2B1C
+                        or first == 0x2B50
+                        or first == 0x2B55
+                        or first == 0x1F004
+                        or first == 0x1F0CF
+                        or first == 0x1F18E
+                        or 0x1F191 <= first <= 0x1F19A
+                        or first == 0x1F201
+                        or first == 0x1F21A
+                        or first == 0x1F22F
+                        or 0x1F232 <= first <= 0x1F236
+                        or 0x1F238 <= first <= 0x1F23A
+                        or 0x1F250 <= first <= 0x1F251
+                    )
                     if (not paragraph or paragraph != paragraph.strip() or not 70 <= size(paragraph) <= 520
                             or "\n" in paragraph or paragraph.count(";") > 2
                             or not (0x1F300 <= first <= 0x1FAFF or 0x2600 <= first <= 0x27BF
+                                    or extra_emoji_presentation
                                     or (date >= "2026-12-13" and len(paragraph) >= 2
                                         and 0x1F1E6 <= first <= 0x1F1FF
                                         and 0x1F1E6 <= ord(paragraph[1]) <= 0x1F1FF))
