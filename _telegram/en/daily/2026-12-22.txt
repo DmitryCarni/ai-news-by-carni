@@ -1,0 +1,17 @@
+AI daily — December 22, 2026
+
+💡 Sivers received an initial $5.8 million order from WT Microelectronics for lasers used in AI data center networks. The distributor plans to help optical module manufacturers qualify the components and increase production in 2027.
+
+🛡️ Abstract launched a system that looks for signs of AI agent attacks before security events reach storage. In the company's own reconstruction of an intrusion, it reported a first detection in under a second. Tools running scheduled searches took tens of minutes.
+
+📋 Ohio Mutual is expanding its use of Convr AI in commercial insurance. The platform will check submissions against the carrier's guidelines and flag information needed for a quote. Ohio Mutual says its initial deployment already shortened quote turnaround times.
+
+⚙️ TokenEase brought models from OpenAI, Anthropic and Google under one prepaid account. Developers can keep their existing software libraries and set separate spending limits for experimental and production applications.
+
+🏦 Infinite opened its customer and payment screening agents to financial institutions. The company says the agents handle about 83% of alerts in its own operation and have cut business onboarding from roughly eight days to one. Decisions requiring professional judgment remain with people.
+
+🤝 Clarify and Yoodli now let sellers rehearse with an AI buyer familiar with a specific deal. A representative can practice responding to an objection from the previous call. The ability to send practice results back to the CRM is still in development.
+
+Key takeaway: AI is taking on more of the groundwork behind decisions, from spotting missing documents to gathering evidence and rehearsing responses to customer objections. Teams can measure the time saved on that work separately from the quality of the final decision.
+
+Full analysis: https://news.carni.ltd/en/daily/2026-12-22/
