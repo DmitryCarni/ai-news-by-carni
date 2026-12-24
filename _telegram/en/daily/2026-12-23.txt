@@ -1,0 +1,17 @@
+AI daily — December 23, 2026
+
+🚕 Verne, Pony.ai and Uber plan to bring autonomous rides to Berlin. Verne has secured a German road-testing permit and started mapping the city. The partners expect non-commercial tests in early 2027 and have yet to announce a date for paid rides.
+
+🛡 Palo Alto Networks intends to acquire Terra Security and integrate its technology into Cortex after closing. Terra’s AI agents continuously test security defenses. Specialists can supervise their actions and stop all agents across a customer’s environment.
+
+🎁 Phia found that about 97% of AI-assisted visits to gift pages carried no AI attribution tag. An assistant may have suggested a gift while the retailer saw a direct visit. The figure covers AI-assisted visits specifically, not all purchases.
+
+🔌 RapidAPI became independent following Nokia’s sale of its public API marketplace. Agents can already access the catalog through MCP. RapidAPI is now considering extending the metering and billing services it offers developers to agents that call APIs directly.
+
+💼 Cognizant introduced OpenAI-powered agents for existing Oracle finance systems. The offering covers five areas, including procurement, payments and treasury. Finance professionals retain responsibility for exceptions, controls and critical decisions.
+
+📬 Teamily AI launched Agentic Mail. An incoming email can become an assignment for an employee or trigger a sequence of steps involving several AI agents and people. Customers can participate through ordinary email.
+
+Key takeaway: As AI takes on more independent work, it becomes increasingly important to understand where it influenced an outcome, what the work cost and who owns the decision.
+
+Full analysis: https://news.carni.ltd/en/daily/2026-12-23/
