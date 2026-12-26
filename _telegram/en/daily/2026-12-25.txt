@@ -1,0 +1,17 @@
+AI daily — December 25, 2026
+
+⚡ Duos announced a five-year agreement worth approximately $127 million with Axe Compute. The customer will fund on-site power generation to address an electricity supply delay. The deal revises the terms of an existing 10 MW expansion, with the facility expected to be ready by mid-June 2027.
+
+🔐 StepSecurity found malicious code in eight AdalFlow releases on PyPI. Simply importing the library triggered an attempt to download additional code. AI service keys, cloud credentials and developer tokens were potentially exposed.
+
+🚗 STRADVISION announced January demonstration rides in Las Vegas for its next-generation Level 2+ driver assistance system. Multiple cameras provide a view around the vehicle to support highway driving and parking. The company has yet to name its automotive supplier partner.
+
+🖥 vLLM 0.36.0 adds Qwen4 MoE support across NVIDIA, AMD and Intel accelerators. The release also lets different model layers store intermediate data at different levels of precision, giving operators more ways to manage memory use on long requests.
+
+📈 Ecer reported improved inquiry conversion at a manufacturer of data center cooling equipment that combined advertising, round-the-clock AI assistance and website interaction analysis. The company did not disclose the size of the improvement or its effect on revenue.
+
+🛠 Codex CLI can now track long-running external tasks through MCP until they finish. Users can follow the progress of a large document processing job and wait for the result even when the service immediately acknowledges receipt of the request.
+
+Key takeaway: Intermediate milestones and business outcomes can be far apart. A signed infrastructure agreement still leaves a facility to bring online, and better inquiry conversion alone does not establish revenue growth.
+
+Full analysis: https://news.carni.ltd/en/daily/2026-12-25/
