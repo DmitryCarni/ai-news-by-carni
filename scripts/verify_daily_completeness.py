@@ -128,26 +128,25 @@ def conclusions_numbered(text: str) -> bool:
 def verify_site_telegram_parity(date: str, label: str, site: str, telegram: str, errors: list[str]) -> None:
     block = re.search(r'<div id="conclusions"[^>]*>(.*?)</div>', site, flags=re.S)
     marker = "Главный вывод:" if label == "RU" else "Key takeaway:"
-    if not block or f"\n{marker}" not in telegram:
-        fail(errors, f"{date}: {label} site/Telegram conclusions missing")
+    title = "Итоги дня" if label == "RU" else "Conclusions"
+    parts = re.split(r"\n\s*\n", telegram.strip())
+    if not block or len(parts) != 9 or not parts[7].startswith(marker + " ") or not parts[7][len(marker):].strip():
+        fail(errors, f"{date}: {label} site/Telegram must contain six ordered conclusions and the main takeaway")
         return
-    site_items = re.findall(r"(?m)^\s*([1-6])\.\s+([^\n]+)$", block.group(1))
-    telegram_body = telegram.split(f"\n{marker}", 1)[0].split("\n", 1)[-1].strip()
-    telegram_items = [p.strip() for p in re.split(r"\n\s*\n", telegram_body) if p.strip()]
-    if len(site_items) != 6 or [int(n) for n, _ in site_items] != list(range(1, 7)) or len(telegram_items) != 6:
-        fail(errors, f"{date}: {label} site/Telegram must contain the same six ordered conclusions")
-        return
-    for n, ((_, site_item), paragraph) in enumerate(zip(site_items, telegram_items), 1):
-        # The emoji is the first whitespace-delimited grapheme; the assembler
-        # requires a space after it before copying the prose to the site.
-        parts = paragraph.split(maxsplit=1)
-        if len(parts) != 2 or " ".join(site_item.split()) != " ".join(parts[1].split()):
-            fail(errors, f"{date}: {label} site/Telegram conclusion {n} differs")
-    site_takeaway = re.search(rf"(?m)^({re.escape(marker)})\s+([^\n]+)$", block.group(1))
-    telegram_takeaway = re.search(rf"(?m)^({re.escape(marker)})\s+([^\n]+)$", telegram)
-    if not site_takeaway or not telegram_takeaway or \
-       " ".join(site_takeaway.group(2).split()) != " ".join(telegram_takeaway.group(2).split()):
-        fail(errors, f"{date}: {label} site/Telegram main takeaway differs")
+    items = []
+    for n, paragraph in enumerate(parts[1:7], 1):
+        story = paragraph.split(maxsplit=1)
+        if len(story) != 2 or not story[1].strip():
+            fail(errors, f"{date}: {label} Telegram conclusion {n} lacks emoji separator")
+            return
+        items.append(story[1].strip())
+    # The independent reader-format check verifies the emoji prefix and the
+    # exact date/footer. Here compare all content, not just matched list rows.
+    expected = "## " + title + "\n" + "\n".join(
+        f"{n}. {item}" for n, item in enumerate(items, 1)
+    ) + "\n\n" + parts[7]
+    if block.group(1).strip() != expected:
+        fail(errors, f"{date}: {label} site/Telegram conclusions differ")
 
 
 def visible_text_len(block: str) -> int:
