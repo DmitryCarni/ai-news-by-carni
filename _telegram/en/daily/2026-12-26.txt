@@ -1,0 +1,17 @@
+AI daily — December 26, 2026
+
+⚡ GoodVision AI plans to build modular computing facilities at sites with existing grid connections. Where sufficient power is available, the first servers could start running before construction of the entire facility is complete.
+
+🔐 Archestra has brought user-specific checks for AI agents in Google Workspace to its 1.5 release line. The checks cover Docs, Sheets and Slides. The developers flag the update as a breaking change.
+
+💸 Omega has turned off automatic second reviews after commands and edits. Its developers estimate that the extra pass added around 50% to the cost of each answer reviewed. Users can still request a review, and /goal run retains it.
+
+⚙️ Trinity can now run a prepared script in place of a model call. The developers say that step incurs no model charges. For lengthy operations through MCP, retrying a request no longer starts a duplicate job.
+
+📊 A-stock-data has fixed a bug that could show financial AI agents future events as if they had already happened. It also revised earnings-per-share growth calculations to distinguish flat growth from a missing forecast.
+
+🏠 HA-MCP now connects AI to Home Assistant’s native device controls. When an operation is rejected, the agent receives the system’s own refusal message. The update requires a Home Assistant restart.
+
+Key takeaway: Teams can manage AI costs by choosing which tasks need a model and how much self-review they warrant. Data quality and access rights still need separate oversight.
+
+Full analysis: https://news.carni.ltd/en/daily/2026-12-26/
