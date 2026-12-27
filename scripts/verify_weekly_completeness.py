@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from pathlib import Path
+from datetime import date
 import re
 import sys
 
@@ -9,6 +10,7 @@ START_WEEK = "2026-W40"
 MIN_FACTUAL_SECTIONS = 4
 MIN_FACTUAL_BLOCKS = 4
 MIN_MONETIZATION_BLOCKS = 2
+NO_BUSINESS_FROM = "2026-W45"
 MIN_CONCLUSIONS = 3
 MIN_BLOCK_CHARS = 520
 
@@ -84,8 +86,10 @@ def verify_weekly_teaser(week: str, label: str, text: str, errors: list[str]) ->
     if (re.search(r"[<>]", plain) or re.search(r"https?://\S+", plain, re.I)
             or re.search(r"&(?!amp;|lt;|gt;|quot;|#\d+;|#x[0-9a-f]+;)", plain, re.I)):
         fail(errors, f"{week}: {label} teaser contains raw URL or invalid HTML characters")
-    if len(re.findall(r"(?m)^\s*•\s+\S", text)) < 3:
+    if week < NO_BUSINESS_FROM and len(re.findall(r"(?m)^\s*•\s+\S", text)) < 3:
         fail(errors, f"{week}: {label} teaser missing three concrete business points")
+    if week >= NO_BUSINESS_FROM and re.search(r"<b>\s*(?:Возможности для бизнеса|Идеи для бизнеса|Business opportunities|Business ideas)\s*</b>", text, re.I):
+        fail(errors, f"{week}: {label} teaser contains prohibited business ideas section")
 
 def verify_week(week: str, errors: list[str]) -> None:
     ru_path = ROOT / "weekly" / f"{week}.md"
@@ -103,6 +107,15 @@ def verify_week(week: str, errors: list[str]) -> None:
     en = en_path.read_text(encoding="utf-8")
     ru_t = ru_t_path.read_text(encoding="utf-8").strip()
     en_t = en_t_path.read_text(encoding="utf-8").strip()
+
+    if week >= NO_BUSINESS_FROM:
+        try:
+            report_date = date.fromisocalendar(int(week[:4]), int(week[-2:]), 4).isoformat()
+        except ValueError:
+            fail(errors, f"{week}: invalid ISO week")
+            return
+        if front_matter_value(ru, "report_date") != report_date or front_matter_value(en, "report_date") != report_date:
+            fail(errors, f"{week}: RU/EN report_date must match ISO Thursday")
 
     expected_ru_permalink = f"/weekly/{week}/"
     expected_en_permalink = f"/en/weekly/{week}/"
@@ -124,10 +137,12 @@ def verify_week(week: str, errors: list[str]) -> None:
         factual_sections = 0
         factual_blocks = 0
         monetization_blocks = 0
+        monetization_sections = 0
         conclusions_body = ""
-        for _title, section_id, body in sections:
+        for title, section_id, body in sections:
             count = len(h3_blocks(body))
-            if section_id == "monetization":
+            if section_id == "monetization" or title.casefold() in {"возможности для бизнеса", "идеи для бизнеса", "business opportunities", "business ideas"}:
+                monetization_sections += 1
                 monetization_blocks += count
             elif section_id == "conclusions":
                 conclusions_body = body
@@ -140,8 +155,11 @@ def verify_week(week: str, errors: list[str]) -> None:
             fail(errors, f"{week}: {label} Weekly has {factual_sections} factual sections; expected at least {MIN_FACTUAL_SECTIONS}")
         if factual_blocks < MIN_FACTUAL_BLOCKS:
             fail(errors, f"{week}: {label} Weekly has {factual_blocks} factual story blocks; expected at least {MIN_FACTUAL_BLOCKS}")
-        if monetization_blocks < MIN_MONETIZATION_BLOCKS:
+        if week < NO_BUSINESS_FROM and monetization_blocks < MIN_MONETIZATION_BLOCKS:
             fail(errors, f"{week}: {label} Weekly has {monetization_blocks} business opportunities; expected at least {MIN_MONETIZATION_BLOCKS}")
+
+        if week >= NO_BUSINESS_FROM and (monetization_sections or 'href="#monetization"' in text):
+            fail(errors, f"{week}: {label} Weekly contains prohibited business ideas section or navigation")
 
         conclusion_count = len(re.findall(r"(?m)^\s*(?:\d+\.|-)\s+\S", conclusions_body))
         if conclusion_count < MIN_CONCLUSIONS:
@@ -176,8 +194,8 @@ def verify_week(week: str, errors: list[str]) -> None:
 def main() -> int:
     errors: list[str] = []
     weeks = sorted(
-        p.stem for p in (ROOT / "weekly").glob("2026-W*.md")
-        if p.stem >= START_WEEK
+        p.stem for p in (ROOT / "weekly").glob("20??-W*.md")
+        if re.fullmatch(r"20\d{2}-W\d{2}", p.stem) and p.stem >= START_WEEK
     )
     if not weeks:
         fail(errors, f"No Weekly files found from {START_WEEK}")
