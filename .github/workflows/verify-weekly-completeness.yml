@@ -6,6 +6,11 @@ on:
       - "weekly/**"
       - "en/weekly/**"
       - "_telegram/weekly/**"
+      - "_telegram/en/weekly/**"
+      - "scripts/weekly_delivery_gate.py"
+      - "scripts/test_weekly_delivery_gate.py"
+      - ".github/workflows/telegram.yml"
+      - ".github/workflows/publish-radar-staging.yml"
       - "scripts/verify_weekly_completeness.py"
       - ".github/workflows/verify-weekly-completeness.yml"
   push:
@@ -14,6 +19,11 @@ on:
       - "weekly/**"
       - "en/weekly/**"
       - "_telegram/weekly/**"
+      - "_telegram/en/weekly/**"
+      - "scripts/weekly_delivery_gate.py"
+      - "scripts/test_weekly_delivery_gate.py"
+      - ".github/workflows/telegram.yml"
+      - ".github/workflows/publish-radar-staging.yml"
       - "scripts/verify_weekly_completeness.py"
       - ".github/workflows/verify-weekly-completeness.yml"
   workflow_dispatch:
@@ -32,3 +42,6 @@ jobs:
           python-version: "3.11"
       - name: Verify Weekly completeness contract
         run: python scripts/verify_weekly_completeness.py
+
+      - name: Verify Weekly sequential delivery and retry guards
+        run: python -m unittest discover -s scripts -p test_weekly_delivery_gate.py
