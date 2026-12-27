@@ -96,6 +96,8 @@ jobs:
               datetime.date.fromisocalendar(int(date[:4]),int(date[-2:]),4).year!=int(date[:4])
           ):
               raise SystemExit('Invalid Weekly report date')
+          if date>='2026-W45':
+              raise SystemExit('Weekly W45+ belongs to Carni2 Weekly; legacy poll refuses dispatch')
           if not isinstance(sha,str) or not re.fullmatch(r'[a-f0-9]{64}',sha):
               raise SystemExit('Invalid Weekly checksum')
           if not isinstance(base64_archive,str) or not 30<len(base64_archive)<=60000:
