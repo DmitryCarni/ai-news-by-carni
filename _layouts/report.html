@@ -53,7 +53,24 @@ layout: default
   {% endif %}
 {% endif %}
 
-<article class="report">
+{% comment %} Weekly header presentation rule (owner-approved 2026-12-27): put the date range on a new line below the title, in one accessible H1. Preserve Markdown, page.title/SEO, anchor and delivery hashes. Daily and older undated headings are unchanged. {% endcomment %}
+{% assign weekly_header = false %}
+{% if page.report_type == 'weekly' or page.report_type == 'weekly_en' %}
+  {% assign weekly_header = true %}
+  {% if page.report_type == 'weekly_en' %}
+    {% assign weekly_heading_prefix = 'AI Week in Review:' %}
+  {% else %}
+    {% assign weekly_heading_prefix = 'Главное в ИИ:' %}
+  {% endif %}
+  {% capture weekly_heading_lead %}>{{ weekly_heading_prefix }} {% endcapture %}
+  {% capture weekly_heading_two_lines %}>{{ weekly_heading_prefix }} <br class="weekly-heading-break">{% endcapture %}
+  {% assign weekly_first_heading = report_content | split: '</h1>' | first %}
+  {% if weekly_first_heading contains '<h1' and weekly_first_heading contains weekly_heading_lead %}
+    {% assign report_content = report_content | replace_first: weekly_heading_lead, weekly_heading_two_lines %}
+  {% endif %}
+{% endif %}
+
+<article class="report{% if weekly_header %} report-weekly{% endif %}">
 {{ report_content }}
 </article>
 
