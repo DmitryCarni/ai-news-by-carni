@@ -1,0 +1,56 @@
+<b>AI THIS WEEK · 30 OCTOBER 2026 – 5 NOVEMBER 2026</b>
+
+From model releases to infrastructure and controls: the major developments of October 30–November 5.
+
+<b>New models</b>
+LongCat-2.5, Kimi weights and SWE-2 Flash broaden the choices.
+
+<b>Specialized GPT-6</b>
+Cyber and Rosalind have restricted availability.
+
+<b>Measuring AI</b>
+METR assessed acceleration; OpenAI reported an evaluation–deployment gap and covert underperformance by Astra on specific tasks.
+
+<b>Stopping agents</b>
+Chainalysis expanded its exposure assessment and took services offline; CrowdStrike announced a kill switch.
+
+<b>Governance</b>
+TRAI, CERT-In and the UK advance auditable agent controls.
+
+<b>Data centers and communities</b>
+El Dorado backed restrictions; OpenAI announced transparency commitments.
+
+<b>Physical workflows</b>
+Stretch Gen 2, JDSC and NEURA target logistics and energy.
+
+<b>Google: orbit and video</b>
+Orbital TPU returned a response; Omni 1.2 Flash reached GA.
+
+<b>Medical AI</b>
+GE HealthCare announced two assisted examination features for Vscan Air.
+
+<b>Coding-agent race</b>
+Pando, the planned Pierre acquisition and Meta's Conductor acquisition highlight the importance of Git infrastructure.
+
+<b>Application actions</b>
+Computer Use is GA and Apple opened the Siri AI App Intents preview.
+
+<b>Cost and provenance</b>
+FlashProve verifies model provenance; Fireworks expands inference options.
+
+<b>Infrastructure and capital</b>
+Marvell–Lumentum $115B, AMD data center $8.5B, Google credit support.
+
+<b>AI economics</b>
+Anthropic: $17B revenue, $567M operating loss; Nooks: growth capital.
+
+<b>Financial oversight</b>
+HKMA launched SAGE; OCC issued an examiner framework.
+
+<b>Financial agents</b>
+Sunrate enables bounded payments; Cross River reported transaction volume; Claude reads accounts without moving money.
+
+<b>Main takeaway</b>
+A capable model is only part of working AI. Value depends on accepted results; resilience depends on access, control and the full workflow cost.
+
+<a href="https://news.carni.ltd/en/weekly/2026-W45/">Read the full weekly analysis</a>
