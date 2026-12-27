@@ -4,8 +4,6 @@ on:
   push:
     branches: [main]
     paths:
-      - '_telegram/weekly/**'
-      - '_telegram/en/weekly/**'
       # One-use recovery: publish only the verified 2026-10-31 Daily teasers on merge.
       - '_telegram/daily/2026-10-31.txt'
       - '_telegram/en/daily/2026-10-31.txt'
@@ -109,6 +107,7 @@ jobs:
 
           add_change() {
             local status="$1" file="$2"
+            [[ "${file}" =~ ^_telegram/(en/)?daily/[0-9]{4}-[0-9]{2}-[0-9]{2}\.txt$ ]] || { echo "Legacy sender refuses non-Daily paths" >&2; exit 1; }
             printf '%s\t%s\n' "${status}" "${file}" >> "${CHANGES_FILE}"
           }
 
@@ -116,7 +115,7 @@ jobs:
             IFS=',' read -ra FILES <<<"${REQUESTED_FILES}"
             for FILE in "${FILES[@]}"; do
               FILE="$(echo "${FILE}" | xargs)"
-              if [[ ! "${FILE}" =~ ^_telegram/(en/)?(daily|weekly)/.+\.txt$ ]]; then
+              if [[ ! "${FILE}" =~ ^_telegram/(en/)?daily/[0-9]{4}-[0-9]{2}-[0-9]{2}\.txt$ ]]; then
                 echo "Invalid requested teaser path: ${FILE}" >&2
                 exit 1
               fi
@@ -129,7 +128,7 @@ jobs:
             BEFORE_SHA='${{ github.event.before }}'
             if [[ -n "${BEFORE_SHA}" && ! "${BEFORE_SHA}" =~ ^0+$ ]] && git cat-file -e "${BEFORE_SHA}^{commit}" 2>/dev/null; then
               git diff --name-status "${BEFORE_SHA}" "${GITHUB_SHA}" | while IFS=$'\t' read -r STATUS FILE; do
-                if [[ ( "${STATUS}" == 'A' || "${STATUS}" == 'M' ) && "${FILE}" =~ ^_telegram/.*\.txt$ ]]; then
+                if [[ ( "${STATUS}" == 'A' || "${STATUS}" == 'M' ) && "${FILE}" =~ ^_telegram/(en/)?daily/[0-9]{4}-[0-9]{2}-[0-9]{2}\.txt$ ]]; then
                   add_change "${STATUS}" "${FILE}"
                 fi
               done
@@ -164,6 +163,7 @@ jobs:
           sort -u "${CHANGES_FILE}" -o "${CHANGES_FILE}"
           while IFS=$'\t' read -r STATUS FILE; do
             [[ -n "${FILE}" ]] || continue
+            [[ "${FILE}" =~ ^_telegram/(en/)?daily/[0-9]{4}-[0-9]{2}-[0-9]{2}\.txt$ ]] || { echo "Legacy sender refuses non-Daily paths" >&2; exit 1; }
             STATE_FILE="_telegram/.state/${FILE#_telegram/}"
             STATE_FILE="${STATE_FILE%.txt}.json"
             if [[ "${FILE}" == _telegram/en/* ]]; then CHAT_ID="${EN_CHAT_ID}"; EDITION=EN; else CHAT_ID="${RU_CHAT_ID}"; EDITION=RU; fi
@@ -172,9 +172,6 @@ jobs:
             (( SIZE <= 15000 )) || { echo "Teaser too large: ${FILE}" >&2; exit 1; }
 
             TELEGRAM_FORMAT_ARGS=()
-            if [[ "${FILE}" == _telegram/weekly/* || "${FILE}" == _telegram/en/weekly/* ]]; then
-              TELEGRAM_FORMAT_ARGS=(--data-urlencode 'parse_mode=HTML')
-            fi
 
             STATE_JSON=''
             if STATE_JSON="$(read_state "${STATE_FILE}")"; then STATUS=M; fi

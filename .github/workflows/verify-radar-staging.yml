@@ -4,7 +4,6 @@ on:
   push:
     branches:
       - 'radar/daily-*'
-      - 'radar/weekly-*'
   workflow_dispatch:
 
 permissions:
@@ -49,17 +48,6 @@ jobs:
                   f"_telegram/en/daily/{token}.txt",
               }
               verifier = ["python", "scripts/verify_daily_completeness.py"]
-          elif branch.startswith("radar/weekly-"):
-              token = branch.removeprefix("radar/weekly-")
-              if not re.fullmatch(r"\d{4}-W\d{2}", token):
-                  raise SystemExit(f"Invalid Weekly staging branch: {branch}")
-              expected = {
-                  f"weekly/{token}.md",
-                  f"en/weekly/{token}.md",
-                  f"_telegram/weekly/{token}.txt",
-                  f"_telegram/en/weekly/{token}.txt",
-              }
-              verifier = ["python", "scripts/verify_weekly_completeness.py"]
           else:
               raise SystemExit(f"Unsupported staging branch: {branch}")
 
@@ -91,7 +79,7 @@ jobs:
 
   dispatch_verified_publish:
     needs: verify
-    if: ${{ startsWith(github.ref, 'refs/heads/radar/daily-') || startsWith(github.ref, 'refs/heads/radar/weekly-') }}
+    if: ${{ startsWith(github.ref, 'refs/heads/radar/daily-') }}
     runs-on: ubuntu-latest
     timeout-minutes: 3
     permissions:
@@ -106,7 +94,7 @@ jobs:
           VERIFIED_SHA: ${{ github.sha }}
         run: |
           set -euo pipefail
-          [[ "${VERIFIED_BRANCH}" =~ ^radar/(daily-[0-9]{4}-[0-9]{2}-[0-9]{2}|weekly-[0-9]{4}-W[0-9]{2})$ ]] || exit 1
+          [[ "${VERIFIED_BRANCH}" =~ ^radar/daily-[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]] || exit 1
           [[ "${VERIFIED_SHA}" =~ ^[0-9a-f]{40}$ ]] || exit 1
           gh workflow run publish-radar-staging.yml --repo "$GITHUB_REPOSITORY" --ref main \
             -f "staging_branch=${VERIFIED_BRANCH}" \
