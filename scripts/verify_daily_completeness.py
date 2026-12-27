@@ -13,6 +13,7 @@ FULL_RUBRIC_START_DATE = "2026-09-28"
 STORY_DEPTH_START_DATE = "2026-10-01"
 RU_LANGUAGE_GUARD_START_DATE = "2026-10-01"
 TELEGRAM_EDITORIAL_GUARD_START_DATE = "2026-10-03"
+SITE_TELEGRAM_PARITY_START_DATE = "2026-12-27"
 
 CANONICAL_NEWS_SECTIONS = ("fundamental", "risk", "applied", "stack", "finance", "finance-tools")
 CANONICAL_SECTION_IDS = set(CANONICAL_NEWS_SECTIONS) | {"monetization", "conclusions"}
@@ -122,6 +123,31 @@ def conclusions_numbered(text: str) -> bool:
         return False
     numbered = re.findall(r"(?m)^\s*\d+\.\s+\S", match.group(1))
     return len(numbered) >= 2
+
+
+def verify_site_telegram_parity(date: str, label: str, site: str, telegram: str, errors: list[str]) -> None:
+    block = re.search(r'<div id="conclusions"[^>]*>(.*?)</div>', site, flags=re.S)
+    marker = "Главный вывод:" if label == "RU" else "Key takeaway:"
+    if not block or f"\n{marker}" not in telegram:
+        fail(errors, f"{date}: {label} site/Telegram conclusions missing")
+        return
+    site_items = re.findall(r"(?m)^\s*([1-6])\.\s+([^\n]+)$", block.group(1))
+    telegram_body = telegram.split(f"\n{marker}", 1)[0].split("\n", 1)[-1].strip()
+    telegram_items = [p.strip() for p in re.split(r"\n\s*\n", telegram_body) if p.strip()]
+    if len(site_items) != 6 or [int(n) for n, _ in site_items] != list(range(1, 7)) or len(telegram_items) != 6:
+        fail(errors, f"{date}: {label} site/Telegram must contain the same six ordered conclusions")
+        return
+    for n, ((_, site_item), paragraph) in enumerate(zip(site_items, telegram_items), 1):
+        # The emoji is the first whitespace-delimited grapheme; the assembler
+        # requires a space after it before copying the prose to the site.
+        parts = paragraph.split(maxsplit=1)
+        if len(parts) != 2 or " ".join(site_item.split()) != " ".join(parts[1].split()):
+            fail(errors, f"{date}: {label} site/Telegram conclusion {n} differs")
+    site_takeaway = re.search(rf"(?m)^({re.escape(marker)})\s+([^\n]+)$", block.group(1))
+    telegram_takeaway = re.search(rf"(?m)^({re.escape(marker)})\s+([^\n]+)$", telegram)
+    if not site_takeaway or not telegram_takeaway or \
+       " ".join(site_takeaway.group(2).split()) != " ".join(telegram_takeaway.group(2).split()):
+        fail(errors, f"{date}: {label} site/Telegram main takeaway differs")
 
 
 def visible_text_len(block: str) -> int:
@@ -528,6 +554,9 @@ def verify_date(date: str, errors: list[str]) -> None:
             "Full analysis:",
             f"https://news.carni.ltd/en/daily/{date}/",
         )
+        if date >= SITE_TELEGRAM_PARITY_START_DATE:
+            verify_site_telegram_parity(date, "RU", ru, actual_ru_teaser, errors)
+            verify_site_telegram_parity(date, "EN", en, actual_en_teaser, errors)
 
     teaser_count = telegram_story_count(tg_path)
     if teaser_count and ru_h3 < teaser_count:

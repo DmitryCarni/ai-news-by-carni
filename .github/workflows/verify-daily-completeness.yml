@@ -7,6 +7,7 @@ on:
       - "en/daily/**"
       - "_telegram/daily/**"
       - "scripts/verify_daily_completeness.py"
+      - "scripts/test_daily_site_telegram_parity.py"
       - ".github/workflows/verify-daily-completeness.yml"
   push:
     branches: [main]
@@ -15,6 +16,7 @@ on:
       - "en/daily/**"
       - "_telegram/daily/**"
       - "scripts/verify_daily_completeness.py"
+      - "scripts/test_daily_site_telegram_parity.py"
       - ".github/workflows/verify-daily-completeness.yml"
   workflow_dispatch:
 
@@ -32,3 +34,5 @@ jobs:
           python-version: "3.11"
       - name: Verify Daily completeness contract
         run: python scripts/verify_daily_completeness.py
+      - name: Verify site and Telegram parity checks
+        run: python scripts/test_daily_site_telegram_parity.py
