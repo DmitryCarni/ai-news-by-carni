@@ -65,6 +65,8 @@ jobs:
           date=os.environ['RADAR_DATE']
           if not re.fullmatch(r'20\d\d-W(?:0[1-9]|[1-4]\d|5[0-3])', date):
               raise SystemExit('invalid week_id')
+          if date>='2026-W45':
+              raise SystemExit('Weekly W45+ belongs to Carni2 Weekly; legacy ingest disabled for this period')
           from datetime import date as date_type
           if date_type.fromisocalendar(int(date[:4]),int(date[-2:]),4).year!=int(date[:4]):
               raise SystemExit('invalid calendar date')
