@@ -41,5 +41,18 @@ class SiteTelegramParityTests(unittest.TestCase):
                     self.assertTrue(errors)
 
 
+    def test_extra_text_and_missing_takeaway_are_rejected(self):
+        for label in ("RU", "EN"):
+            site, telegram = sample(label)
+            for changed_site, changed_telegram in (
+                (site.replace("\n</div>", "\n7. Extra conclusion\n</div>"), telegram),
+                (site.replace("Story 1", "Story  1"), telegram),
+                (site, "\n\n".join(p for p in telegram.strip().split("\n\n") if not p.startswith(("Главный вывод:", "Key takeaway:"))))
+            ):
+                errors = []
+                verify_site_telegram_parity("2026-12-27", label, changed_site, changed_telegram, errors)
+                self.assertTrue(errors)
+
+
 if __name__ == "__main__":
     unittest.main()
