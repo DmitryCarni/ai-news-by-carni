@@ -13,6 +13,7 @@ FULL_RUBRIC_START_DATE = "2026-09-28"
 STORY_DEPTH_START_DATE = "2026-10-01"
 RU_LANGUAGE_GUARD_START_DATE = "2026-10-01"
 TELEGRAM_EDITORIAL_GUARD_START_DATE = "2026-10-03"
+SITE_TELEGRAM_PARITY_START_DATE = "2026-12-27"
 
 CANONICAL_NEWS_SECTIONS = ("fundamental", "risk", "applied", "stack", "finance", "finance-tools")
 CANONICAL_SECTION_IDS = set(CANONICAL_NEWS_SECTIONS) | {"monetization", "conclusions"}
@@ -122,6 +123,30 @@ def conclusions_numbered(text: str) -> bool:
         return False
     numbered = re.findall(r"(?m)^\s*\d+\.\s+\S", match.group(1))
     return len(numbered) >= 2
+
+
+def verify_site_telegram_parity(date: str, label: str, site: str, telegram: str, errors: list[str]) -> None:
+    block = re.search(r'<div id="conclusions"[^>]*>(.*?)</div>', site, flags=re.S)
+    marker = "Главный вывод:" if label == "RU" else "Key takeaway:"
+    title = "Итоги дня" if label == "RU" else "Conclusions"
+    parts = re.split(r"\n\s*\n", telegram.strip())
+    if not block or len(parts) != 9 or not parts[7].startswith(marker + " ") or not parts[7][len(marker):].strip():
+        fail(errors, f"{date}: {label} site/Telegram must contain six ordered conclusions and the main takeaway")
+        return
+    items = []
+    for n, paragraph in enumerate(parts[1:7], 1):
+        story = paragraph.split(maxsplit=1)
+        if len(story) != 2 or not story[1].strip():
+            fail(errors, f"{date}: {label} Telegram conclusion {n} lacks emoji separator")
+            return
+        items.append(story[1].strip())
+    # The independent reader-format check verifies the emoji prefix and the
+    # exact date/footer. Here compare all content, not just matched list rows.
+    expected = "## " + title + "\n" + "\n".join(
+        f"{n}. {item}" for n, item in enumerate(items, 1)
+    ) + "\n\n" + parts[7]
+    if block.group(1).strip() != expected:
+        fail(errors, f"{date}: {label} site/Telegram conclusions differ")
 
 
 def visible_text_len(block: str) -> int:
@@ -528,6 +553,9 @@ def verify_date(date: str, errors: list[str]) -> None:
             "Full analysis:",
             f"https://news.carni.ltd/en/daily/{date}/",
         )
+        if date >= SITE_TELEGRAM_PARITY_START_DATE:
+            verify_site_telegram_parity(date, "RU", ru, actual_ru_teaser, errors)
+            verify_site_telegram_parity(date, "EN", en, actual_en_teaser, errors)
 
     teaser_count = telegram_story_count(tg_path)
     if teaser_count and ru_h3 < teaser_count:
