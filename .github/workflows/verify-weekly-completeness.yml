@@ -9,8 +9,8 @@ on:
       - "_telegram/en/weekly/**"
       - "scripts/weekly_delivery_gate.py"
       - "scripts/test_weekly_delivery_gate.py"
-      - ".github/workflows/telegram.yml"
-      - ".github/workflows/publish-radar-staging.yml"
+      - "scripts/publish_weekly_telegram.sh"
+      - ".github/workflows/publish-carni2-weekly.yml"
       - "scripts/verify_weekly_completeness.py"
       - ".github/workflows/verify-weekly-completeness.yml"
   push:
@@ -22,8 +22,8 @@ on:
       - "_telegram/en/weekly/**"
       - "scripts/weekly_delivery_gate.py"
       - "scripts/test_weekly_delivery_gate.py"
-      - ".github/workflows/telegram.yml"
-      - ".github/workflows/publish-radar-staging.yml"
+      - "scripts/publish_weekly_telegram.sh"
+      - ".github/workflows/publish-carni2-weekly.yml"
       - "scripts/verify_weekly_completeness.py"
       - ".github/workflows/verify-weekly-completeness.yml"
   workflow_dispatch:
@@ -45,3 +45,6 @@ jobs:
 
       - name: Verify Weekly sequential delivery and retry guards
         run: python -m unittest discover -s scripts -p test_weekly_delivery_gate.py
+
+      - name: Check Weekly Telegram sender syntax
+        run: bash -n scripts/publish_weekly_telegram.sh
