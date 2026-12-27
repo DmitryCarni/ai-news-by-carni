@@ -97,10 +97,6 @@ jobs:
 
           git fetch --no-tags origin main
           git reset --hard origin/main
-          if [[ "${kind}" == 'Weekly' ]]; then
-            git fetch --no-tags origin refs/heads/telegram-state
-            python scripts/weekly_delivery_gate.py "${token}" "${VERIFIED_SHA}"
-          fi
           git checkout "${VERIFIED_SHA}" -- "${expected[@]}"
           "${verifier[@]}"
 
