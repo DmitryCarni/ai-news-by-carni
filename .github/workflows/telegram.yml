@@ -179,44 +179,11 @@ jobs:
             STATE_JSON=''
             if STATE_JSON="$(read_state "${STATE_FILE}")"; then STATUS=M; fi
 
-            # Weekly uses a durable intent on the existing state branch BEFORE sendMessage.
-            # Unknown outcome is MANUAL, never a new send. Daily behavior is unchanged.
-            if [[ "${FILE}" == _telegram/weekly/* || "${FILE}" == _telegram/en/weekly/* ]]; then
-              CURRENT="$(sha256sum "${FILE}" | cut -d' ' -f1)"
-              if [[ -n "${STATE_JSON}" ]]; then
-                if ! jq -e --arg source "${FILE}" --arg edition "${EDITION}" \
-                    '.source_file==$source and .edition==$edition and (.message_id|type=="number") and .message_id>0 and (.message_id|floor)==.message_id' <<<"${STATE_JSON}" >/dev/null; then
-                  echo "::error::Invalid Weekly message receipt: ${STATE_FILE}"
-                  exit 1
-                fi
-                if [[ "$(jq -r '.content_sha256 // empty' <<<"${STATE_JSON}")" == "${CURRENT}" ]]; then
-                  echo "Exact Weekly receipt already recorded: ${FILE}"
-                  continue
-                fi
-              elif [[ "${STATUS}" == 'A' ]]; then
-                INTENT_FILE="${STATE_FILE%.json}.intent.json"
-                if [[ -e "${STATE_WORKTREE}/${INTENT_FILE}" ]]; then
-                  echo "::error::Weekly send outcome unknown; reconcile manually before any new send: ${FILE}"
-                  exit 1
-                fi
-                mkdir -p "${STATE_WORKTREE}/$(dirname "${INTENT_FILE}")"
-                jq -n --arg source "${FILE}" --arg edition "${EDITION}" --arg sha "${CURRENT}" --arg run "${GITHUB_RUN_ID}" \
-                  '{source_file:$source,edition:$edition,content_sha256:$sha,run_id:$run,status:"reserved"}' \
-                  > "${STATE_WORKTREE}/${INTENT_FILE}"
-                git -C "${STATE_WORKTREE}" add "${INTENT_FILE}"
-                git -C "${STATE_WORKTREE}" commit -m "Reserve Weekly Telegram send for ${FILE}"
-                git -C "${STATE_WORKTREE}" push origin "HEAD:${STATE_BRANCH}"
-              fi
-            fi
-
             if [[ "${STATUS}" == 'A' ]]; then
               echo "Publishing new ${FILE} to ${EDITION}."
               RESPONSE="$(telegram_call sendMessage --data-urlencode "chat_id=${CHAT_ID}" --data-urlencode "text@${FILE}" "${TELEGRAM_FORMAT_ARGS[@]}" --data-urlencode 'disable_web_page_preview=false')"
               MESSAGE_ID="$(jq -r '.result.message_id // empty' <<<"${RESPONSE}")"
               [[ -n "${MESSAGE_ID}" ]] || { echo "No message_id for ${FILE}" >&2; exit 1; }
-              if [[ "${FILE}" == _telegram/weekly/* || "${FILE}" == _telegram/en/weekly/* ]]; then
-                [[ "${MESSAGE_ID}" =~ ^[1-9][0-9]*$ ]] || { echo "::error::Invalid Weekly message_id"; exit 1; }
-              fi
               persist_state "${STATE_FILE}" "${FILE}" "${EDITION}" "${MESSAGE_ID}"
             else
               [[ -n "${STATE_JSON}" ]] || { echo "No state for modified teaser ${FILE}; refusing duplicate." >&2; exit 1; }
