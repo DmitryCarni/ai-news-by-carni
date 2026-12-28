@@ -1,0 +1,17 @@
+AI daily — December 27, 2026
+
+💻 Large models that only partially fit in a Mac’s memory can run faster on the same hardware. In an experimental oMLX build, developers reported roughly 1.5 times the generation speed by keeping the GPU busy while model parameters loaded from SSD storage.
+
+🔐 An AI agent can gain new powers even when its tool allowlist stays unchanged. An MCP Atlassian update extends existing Jira editing permissions to deleting comments or attachments. Read-only mode still blocks both operations.
+
+🎙️ On-device speech recognition lets a teleprompter follow the presenter’s words. BaoCut includes a fallback when the model fails, but testing relied mainly on synthetic speech. Accuracy under real recording conditions remains unconfirmed.
+
+🔄 A failure during a long video analysis need not trigger another bill for processing the entire recording. Summarize can retry a missing segment separately and resend a finished summary. A provider may still have charged for a request whose outcome is unknown.
+
+📈 A surge in coverage can help analysts decide which companies deserve a closer look. AlphAI brings unusual news activity together with a stock chart and AI analysis of the leading story. The value of that signal for time-sensitive work depends on data freshness, with a one-hour delay on the free plan.
+
+📊 Correct values in edited cells alone cannot establish that a financial report survived an AI-assisted update intact. Fixes in Excel MCP Server illustrate why the records visible after sorting and the charts on other sheets also matter.
+
+Key takeaway: Much of AI’s practical value depends on the software around the model. It determines how long computations take, which actions an agent can perform and how much work must be repeated after a failure.
+
+Full analysis: https://news.carni.ltd/en/daily/2026-12-27/
