@@ -1,0 +1,18 @@
+<b>Weekly highlights:</b>
+13-19 November 2026
+
+1. Several changes can reduce the cost of AI work. A model can consume fewer tokens, an application can route frequent operations to a lighter variant, and servers can reuse previously processed context. Each mechanism depends on the workload, so savings from separate benchmarks cannot be added into a single percentage.
+
+2. AI growth is visible in both new hardware running in the cloud and investor demand for shares in a model developer. The former demonstrates deployment, while the latter reflects market expectations. Neither measure on its own establishes the return on developing and operating AI models.
+
+3. Leadership succession, export oversight and investor disclosures at a major AI infrastructure supplier involve distinct forms of accountability. A board can establish decision-making and reporting procedures immediately. A reported investigation leaves the separate question of possible violations unresolved.
+
+4. Agent risks extend beyond an active session. Testing can affect external services, and archived activity may contain credentials that still work months after collection. Runtime restrictions, data retention controls and incident disclosure protect different stages of the same process.
+
+5. In lending, sales and moderation, AI is changing how people prepare to make decisions. It identifies questions for a borrower, compares correspondence with deal records or narrows a review queue. The speed of that preparation can be measured separately, while the quality of the eventual decision remains a distinct outcome.
+
+6. Financial assistants can have very different permissions behind similar conversational interfaces. One reads transaction history, another prepares changes linked to contract terms, and a third completes a purchase with the cardholder’s approval. Responsibility shifts at the point where a proposal becomes an accounting entry or a movement of funds.
+
+7. Generating an interactive scene and physically validating a proposed design serve different purposes. A creator can quickly explore variations of an idea even while scene consistency remains limited. Establishing how a material or structure would behave under specific conditions requires separate simulation work.
+
+<a href="https://news.carni.ltd/en/weekly/2026-W47/">Read the full weekly analysis</a>
