@@ -75,9 +75,14 @@ nav a{color:var(--muted);font-size:14px}
 .eyebrow{display:inline-block;color:var(--accent2);font-size:12px;text-transform:uppercase;letter-spacing:.12em;font-weight:700}
 h1,h2,h3{line-height:1.2;letter-spacing:-.025em}
 h1{font-size:clamp(36px,7vw,64px);margin:10px 0 16px}
-.report>h1{font-size:clamp(44px,6vw,64px);line-height:1.05;white-space:nowrap;letter-spacing:-.045em}
+.report>h1,
+.report.report-weekly>h1:is(#главное-за-неделю,#weekly-highlights)+p:has(>strong:only-child){font-size:clamp(44px,6vw,64px);line-height:1.05;white-space:nowrap;letter-spacing:-.045em}
 /* Weekly: date is a separate line inside the same H1; allow narrow-screen wrapping. */
-.report.report-weekly>h1{white-space:normal;overflow-wrap:anywhere}
+.report.report-weekly>h1,
+.report.report-weekly>h1:is(#главное-за-неделю,#weekly-highlights)+p:has(>strong:only-child){white-space:normal;overflow-wrap:anywhere}
+/* Weekly split date: match the title typography without changing delivered Markdown. */
+.report.report-weekly>h1:is(#главное-за-неделю,#weekly-highlights):has(+p>strong:only-child){margin-bottom:0}
+.report.report-weekly>h1:is(#главное-за-неделю,#weekly-highlights)+p:has(>strong:only-child){margin:0 0 16px;font-weight:700}
 h2{font-size:clamp(26px,4vw,34px);margin-top:54px;padding-top:12px;border-top:1px solid var(--line)}
 h3{font-size:21px;margin-top:32px}
 .lead{color:var(--lead);font-size:19px;max-width:760px}
@@ -142,7 +147,8 @@ h2#fundamental{margin-top:30px}
 .footer-brand small{display:block;margin-top:4px;color:var(--muted);font-size:12px}
 
 @media(max-width:760px){
-  .report>h1{font-size:clamp(34px,9vw,44px);white-space:normal;letter-spacing:-.035em;line-height:1.1}
+  .report>h1,
+  .report.report-weekly>h1:is(#главное-за-неделю,#weekly-highlights)+p:has(>strong:only-child){font-size:clamp(34px,9vw,44px);white-space:normal;letter-spacing:-.035em;line-height:1.1}
 }
 
 @media(max-width:700px){
