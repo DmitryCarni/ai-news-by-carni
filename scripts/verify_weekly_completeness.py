@@ -1,7 +1,8 @@
 from __future__ import annotations
 
 from pathlib import Path
-from datetime import date
+from datetime import date,timedelta
+import html
 import re
 import sys
 
@@ -44,6 +45,35 @@ def visible_text_len(text: str) -> int:
     text = re.sub(r"\[([^\]]+)\]\([^\)]+\)", r"\1", text)
     text = re.sub(r"\s+", " ", text).strip()
     return len(text)
+
+FROM='2026-W47'
+RU=('', '\u044f\u043d\u0432\u0430\u0440\u044f','\u0444\u0435\u0432\u0440\u0430\u043b\u044f','\u043c\u0430\u0440\u0442\u0430','\u0430\u043f\u0440\u0435\u043b\u044f','\u043c\u0430\u044f','\u0438\u044e\u043d\u044f','\u0438\u044e\u043b\u044f','\u0430\u0432\u0433\u0443\u0441\u0442\u0430','\u0441\u0435\u043d\u0442\u044f\u0431\u0440\u044f','\u043e\u043a\u0442\u044f\u0431\u0440\u044f','\u043d\u043e\u044f\u0431\u0440\u044f','\u0434\u0435\u043a\u0430\u0431\u0440\u044f')
+EN=('','January','February','March','April','May','June','July','August','September','October','November','December')
+def enabled(w):return w>=FROM
+def header(w,lang):
+    z=date.fromisocalendar(int(w[:4]),int(w[-2:]),4);a=z-timedelta(days=6);m=RU if lang=='ru' else EN
+    title='\u0413\u043b\u0430\u0432\u043d\u043e\u0435 \u0437\u0430 \u043d\u0435\u0434\u0435\u043b\u044e:' if lang=='ru' else 'Weekly highlights:'
+    suffix=' \u0433\u043e\u0434\u0430' if lang=='ru' else ''
+    if a.month==z.month and a.year==z.year:period=f'{a.day:02d}-{z.day:02d} {m[z.month]} {z.year}{suffix}'
+    elif a.year==z.year:period=f'{a.day:02d} {m[a.month]} - {z.day:02d} {m[z.month]} {z.year}{suffix}'
+    else:period=f'{a.day:02d} {m[a.month]} {a.year}{suffix} - {z.day:02d} {m[z.month]} {z.year}{suffix}'
+    return title,period
+
+def verify_weekly_parity(week,label,site,text,errors):
+    lang='en' if label=='EN' else 'ru';title,period=header(week,lang)
+    if not re.search(r'(?m)^# '+re.escape(title)+r'\n\n\*\*'+re.escape(period)+r'\*\*$',site):
+        fail(errors,f"{week}: {label} fixed Weekly heading/period mismatch")
+    parts=[body for _,id,body in section_blocks(site) if id=='conclusions']
+    lines=re.findall(r'(?m)^(\d+)\. (.+)$',parts[0]) if len(parts)==1 else []
+    if len(lines)<3 or [int(n) for n,_ in lines]!=list(range(1,len(lines)+1)):
+        fail(errors,f"{week}: {label} invalid ordered conclusions");return
+    if any(re.search(r"[<>]|https?://|\[[^\]]+\]\(|\*\*|\x60|__",t) for _,t in lines):
+        fail(errors,f"{week}: {label} conclusions must be plain safe text");return
+    url='https://news.carni.ltd'+('/en' if lang=='en' else '')+'/weekly/'+week+'/'
+    cta='Read the full weekly analysis' if lang=='en' else '\u0427\u0438\u0442\u0430\u0442\u044c \u043d\u0435\u0434\u0435\u043b\u044c\u043d\u044b\u0439 \u0440\u0430\u0437\u0431\u043e\u0440'
+    expected='<b>'+html.escape(title,quote=False)+'</b>\n'+period+'\n\n'+'\n\n'.join(n+'. '+html.escape(t,quote=False) for n,t in lines)+f'\n\n<a href="{url}">{cta}</a>'
+    if text!=expected or len(text.encode('utf-16-le'))//2>3500:
+        fail(errors,f"{week}: {label} Telegram must equal site conclusions and fit 3500 UTF-16 units")
 
 def verify_weekly_teaser(week: str, label: str, text: str, errors: list[str]) -> None:
     """W44+ public acceptance mirror of private Weekly Telegram contract."""
@@ -185,7 +215,10 @@ def verify_week(week: str, errors: list[str]) -> None:
         fail(errors, f"{week}: RU teaser missing exact Weekly URL")
     if en_url not in en_t:
         fail(errors, f"{week}: EN teaser missing exact Weekly URL")
-    if week >= "2026-W44":
+    if enabled(week):
+        verify_weekly_parity(week,"RU",ru,ru_t,errors)
+        verify_weekly_parity(week,"EN",en,en_t,errors)
+    elif week >= "2026-W44":
         verify_weekly_teaser(week, "RU", ru_t, errors)
         verify_weekly_teaser(week, "EN", en_t, errors)
     elif len(ru_t) < 300 or len(en_t) < 300:
