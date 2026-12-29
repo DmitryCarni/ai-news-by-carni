@@ -1,0 +1,47 @@
+<b>AI THIS WEEK · 6–12 NOVEMBER 2026</b>
+
+AI News by Carni · November 6–12. What does AI work cost, and how can its results be checked?
+
+<b>Model economics</b>
+Meta released Ember, Anthropic updated Fable and Mythos, and Google expanded Carbon access. Cost per completed task matters.
+
+<b>Code verification</b>
+DeepMind reported machine-checked proofs of selected properties of Signal code.
+
+<b>NVIDIA leadership</b>
+NVIDIA announced Huang’s resignation. Kress agreed to serve as interim CEO.
+
+<b>AI oversight</b>
+NIST published a draft on agent threats. Australia proposed independent model evaluations.
+
+<b>Agent security</b>
+Varonis added AI controls for browsers, endpoints and gateway traffic.
+
+<b>Business agents</b>
+OpenAI introduced business profiles in beta. IBM and Microsoft unveiled Imagine Enterprise.
+
+<b>Voice translation</b>
+DeepL enabled Aure in eight languages to follow changes in pace and intonation.
+
+<b>Google infrastructure</b>
+Two TPU configurations and Decisions API target confidential computing, long contexts and classification.
+
+<b>Bank analytics</b>
+Oracle made two applications available for liquidity and customer profitability analysis.
+
+<b>Insurance portfolios</b>
+IntellectAI combined portfolio analysis and underwriting actions in one application.
+
+<b>Financial controls</b>
+TeamOhana linked agents to budgets, Tango introduced lease checks and BlackLine outlined SAP integration plans.
+
+<b>Anthropic IPO</b>
+Anthropic began its roadshow with a preliminary range of $70–78 per share.
+
+<b>OpenAI revenue</b>
+Bloomberg and The Information reported quarterly revenue of about $10 billion.
+
+<b>Main takeaway</b>
+The full review includes sources, access conditions and the limits of each finding.
+
+<a href="https://news.carni.ltd/en/weekly/2026-W46/">Read the full weekly analysis</a>
