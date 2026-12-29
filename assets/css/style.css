@@ -83,6 +83,7 @@ h1{font-size:clamp(36px,7vw,64px);margin:10px 0 16px}
 /* Weekly split date: match the title typography without changing delivered Markdown. */
 .report.report-weekly>h1:is(#главное-за-неделю,#weekly-highlights):has(+p>strong:only-child){margin-bottom:0}
 .report.report-weekly>h1:is(#главное-за-неделю,#weekly-highlights)+p:has(>strong:only-child){margin:0 0 16px;font-weight:700}
+.report.report-weekly>h1:is(#главное-за-неделю,#weekly-highlights)+p:has(>strong:only-child)>strong{font-weight:inherit}
 h2{font-size:clamp(26px,4vw,34px);margin-top:54px;padding-top:12px;border-top:1px solid var(--line)}
 h3{font-size:21px;margin-top:32px}
 .lead{color:var(--lead);font-size:19px;max-width:760px}
