@@ -1,0 +1,17 @@
+AI daily — December 28, 2026
+
+💻 A coding agent can now launch a workload on a rented GPU. When rates fluctuate with hardware availability, granting permission to run a job also means authorizing a financial commitment.
+
+🧠 An AI assistant's agreement with a user's hypothesis is no guarantee that the evidence supports it. Comparing responses across different stated expectations can reveal possible deference, but measuring the effect also requires accounting for ordinary variation in answers.
+
+🛒 A coffee maker's exact height tells an AI shopping assistant more than the word “compact.” Detailed specifications help match products to requests, while the value of orders attributed to assistant referrals leaves the retailer's incremental sales uncertain.
+
+🔎 An AI assistant can estimate department sizes independently and seek permission only for expensive research. When the data provider enforces those rules on its server, it can reject an unauthorized request before charging the account.
+
+🏦 Time savings in lending can continue well beyond approval. At one credit union, reported results show that reusing customer information accelerated account opening and automated record-keeping reduced the time spent preparing monthly reports.
+
+🧩 AI agents can retrieve instructions directly from a tool's server when they need them. File sizes and checksums give clients a way to verify that the material they receive matches the files listed in the manifest.
+
+Key takeaway: As businesses delegate more work to AI, permission, cost and demonstrated value become separate questions. A budget can limit spending on computation. The value of a recommendation or an automated process depends on what actually changes for the business.
+
+Full analysis: https://news.carni.ltd/en/daily/2026-12-28/
