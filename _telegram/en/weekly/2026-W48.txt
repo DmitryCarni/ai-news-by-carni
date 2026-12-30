@@ -1,0 +1,12 @@
+<b>Weekly highlights:</b>
+20-26 November 2026
+
+1. OpenAI is expanding its product line while tightening safety and measurement practices. The chief scientist’s call for a shared pre‑training progress metric (perplexity) signals a move toward more transparent safety benchmarks. Meanwhile, the rollout of GPT‑6.2 for Plus users and the launch of dedicated medical configurations demonstrate a push to broaden commercial and clinical use cases, all under a framework that tracks reasoning quality and safety compliance.
+
+2. AI hardware demand is accelerating, with Dell reporting a 291% YoY jump in AI‑server revenue and NVIDIA’s board reinstating Jensen Huang to steer the company’s strategic direction. PyTorch and NVIDIA’s joint effort to run large robotics models on Jetson Orin Nano shows that edge deployment is becoming viable, reinforcing the trend toward on‑device inference.
+
+3. Regulatory and protective measures are tightening around AI. New York’s ban on chatbot toys imposes hefty fines, while Signal introduces screen‑level protection against AI assistants on mobile. OpenAI and Cisco’s Shirudo, a temporary Linux protection using eBPF, illustrates how operators can test and deploy safeguards without service interruption.
+
+4. AI is increasingly embedded in enterprise workflows. Anthropic’s Claude Ship offers policy‑based code approvals, AWS Quick packages agents and workflows into installable plugins, and Expensify’s Insights delivers AI‑driven analytics on expense processes. These tools illustrate a shift toward AI‑augmented operational efficiency across sectors.
+
+<a href="https://news.carni.ltd/en/weekly/2026-W48/">Read the full weekly analysis</a>
