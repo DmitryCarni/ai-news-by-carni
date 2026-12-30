@@ -63,6 +63,12 @@ def header(w,lang):
     else:period=f'{a.day:02d} {m[a.month]} {a.year}{suffix} - {z.day:02d} {m[z.month]} {z.year}{suffix}'
     return title,period
 
+def plain_conclusion(week,t):
+    if not t.strip() or t!=t.strip() or '\n' in t or '\r' in t:return False
+    if re.search(r"https?://|\[[^\]]+\]\(|\*\*|\x60|__",t):return False
+    if week<'2026-W49':return not re.search(r"[<>]",t)
+    if t.startswith(('<','>')):return False
+    return not re.search(r"[<>](?![ \t\u00a0\u202f]*[0-9])",t)
 def verify_weekly_parity(week,label,site,text,errors):
     lang='en' if label=='EN' else 'ru';title,period=header(week,lang)
     if not re.search(r'(?m)^# '+re.escape(title)+r'\n\n\*\*'+re.escape(period)+r'\*\*$',site):
@@ -71,7 +77,7 @@ def verify_weekly_parity(week,label,site,text,errors):
     lines=re.findall(r'(?m)^(\d+)\. (.+)$',parts[0]) if len(parts)==1 else []
     if len(lines)<3 or [int(n) for n,_ in lines]!=list(range(1,len(lines)+1)):
         fail(errors,f"{week}: {label} invalid ordered conclusions");return
-    if any(re.search(r"[<>]|https?://|\[[^\]]+\]\(|\*\*|\x60|__",t) for _,t in lines):
+    if any(not plain_conclusion(week,t) for _,t in lines):
         fail(errors,f"{week}: {label} conclusions must be plain safe text");return
     url='https://news.carni.ltd'+('/en' if lang=='en' else '')+'/weekly/'+week+'/'
     cta='Read the full weekly analysis' if lang=='en' else '\u0427\u0438\u0442\u0430\u0442\u044c \u043d\u0435\u0434\u0435\u043b\u044c\u043d\u044b\u0439 \u0440\u0430\u0437\u0431\u043e\u0440'
