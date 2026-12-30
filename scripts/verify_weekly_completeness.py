@@ -47,6 +47,10 @@ def visible_text_len(text: str) -> int:
     return len(text)
 
 FROM='2026-W47'
+EMOJI_FROM='2026-W49'
+EMOJIS=frozenset('\U0001f9e0\U0001f512\U0001f916\U0001f9f1\U0001f3e6\U0001f9e9\U0001f539')
+def emoji_prefixes(text):
+    return [block.split(' ',1)[0] for block in text.split('\n\n')[1:-1]]
 RU=('', '\u044f\u043d\u0432\u0430\u0440\u044f','\u0444\u0435\u0432\u0440\u0430\u043b\u044f','\u043c\u0430\u0440\u0442\u0430','\u0430\u043f\u0440\u0435\u043b\u044f','\u043c\u0430\u044f','\u0438\u044e\u043d\u044f','\u0438\u044e\u043b\u044f','\u0430\u0432\u0433\u0443\u0441\u0442\u0430','\u0441\u0435\u043d\u0442\u044f\u0431\u0440\u044f','\u043e\u043a\u0442\u044f\u0431\u0440\u044f','\u043d\u043e\u044f\u0431\u0440\u044f','\u0434\u0435\u043a\u0430\u0431\u0440\u044f')
 EN=('','January','February','March','April','May','June','July','August','September','October','November','December')
 def enabled(w):return w>=FROM
@@ -71,7 +75,13 @@ def verify_weekly_parity(week,label,site,text,errors):
         fail(errors,f"{week}: {label} conclusions must be plain safe text");return
     url='https://news.carni.ltd'+('/en' if lang=='en' else '')+'/weekly/'+week+'/'
     cta='Read the full weekly analysis' if lang=='en' else '\u0427\u0438\u0442\u0430\u0442\u044c \u043d\u0435\u0434\u0435\u043b\u044c\u043d\u044b\u0439 \u0440\u0430\u0437\u0431\u043e\u0440'
-    expected='<b>'+html.escape(title,quote=False)+'</b>\n'+period+'\n\n'+'\n\n'.join(n+'. '+html.escape(t,quote=False) for n,t in lines)+f'\n\n<a href="{url}">{cta}</a>'
+    if week>=EMOJI_FROM:
+        emojis=emoji_prefixes(text)
+        if len(emojis)!=len(lines) or any(e not in EMOJIS for e in emojis):
+            fail(errors,f'{week}: {label} each conclusion must begin with one allowed emoji');return
+        prefixes=[e+' ' for e in emojis]
+    else:prefixes=[n+'. ' for n,_ in lines]
+    expected='<b>'+html.escape(title,quote=False)+'</b>\n'+period+'\n\n'+'\n\n'.join(prefix+html.escape(t,quote=False) for prefix,(_,t) in zip(prefixes,lines))+f'\n\n<a href="{url}">{cta}</a>'
     if text!=expected or len(text.encode('utf-16-le'))//2>3500:
         fail(errors,f"{week}: {label} Telegram must equal site conclusions and fit 3500 UTF-16 units")
 
@@ -218,6 +228,8 @@ def verify_week(week: str, errors: list[str]) -> None:
     if enabled(week):
         verify_weekly_parity(week,"RU",ru,ru_t,errors)
         verify_weekly_parity(week,"EN",en,en_t,errors)
+        if week>=EMOJI_FROM and emoji_prefixes(ru_t)!=emoji_prefixes(en_t):
+            fail(errors,f"{week}: RU/EN Weekly conclusion emojis differ")
     elif week >= "2026-W44":
         verify_weekly_teaser(week, "RU", ru_t, errors)
         verify_weekly_teaser(week, "EN", en_t, errors)
