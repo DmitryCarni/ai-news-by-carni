@@ -1,0 +1,12 @@
+<b>Weekly highlights:</b>
+27 November - 03 December 2026
+
+🧠 Google’s Gemini 4 Live now delivers spoken answers in 0.39 s, a dramatic drop from Gemini 3.8 Live’s &gt;1 s latency, and the company is rolling out both Gemini 4 Live and Gemini 4 Live Translate via AI Studio and Live API.
+
+🧠 Companies could use open-weight models for tasks ranging from searching images and videos with queries in different languages to developing software.
+
+🧠 AWS’s new Trainium3SR chip splits prompt processing and response generation across two specialized processors, while the accompanying Trn3SR system accelerates answer generation, signalling a shift toward more efficient inference pipelines.
+
+🔒 The NSA’s call for rapid migration to post‑quantum cryptography follows revelations that advanced AI systems can threaten existing cryptographic protocols, underscoring the growing intersection of AI capabilities and national‑security infrastructure.
+
+<a href="https://news.carni.ltd/en/weekly/2026-W49/">Read the full weekly analysis</a>
