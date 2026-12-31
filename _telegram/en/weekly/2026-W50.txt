@@ -1,0 +1,12 @@
+<b>Weekly highlights:</b>
+04-10 December 2026
+
+🧠 This week saw the release of several large open models covering image, text, and multimodal generation, opening new possibilities for high‑performance generation experiments.
+
+🔒 Regulatory and corporate controls on agents intensified: the UK CMA probes Meta Muse’s access to WhatsApp, Anthropic imposes limits on using Claude for hacking, and Meta Muse in the EU keeps working after app closure.
+
+🏦 Financial services are embedding AI agents for automating reporting and client interactions: BPI proposes stronger protection for money movements, Jack Henry speeds up SAR draft preparation, and Databricks launches Genie for financial services.
+
+🤖 Creative and speech AI tools keep improving: Canva Cora unifies all stages of a creative project, Guidewire Concierge automates insurance claims, and Cohere releases Transcribe 2 and Transcribe 2 Nano speech recognition models.
+
+<a href="https://news.carni.ltd/en/weekly/2026-W50/">Read the full weekly analysis</a>
