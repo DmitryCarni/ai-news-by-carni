@@ -1,0 +1,12 @@
+<b>Weekly highlights:</b>
+11-17 December 2026
+
+🧠 Large language models increasingly enable continuous conversations and specialized task execution, unlocking new service and product possibilities.
+
+🔒 AI‑driven cybersecurity tools are proving effective while attracting growing regulatory scrutiny.
+
+🔹 Agent models are broadening automation for both consumers and enterprises, offering ready solutions from video generation to decision making.
+
+🔹 Enterprise AI infrastructure and integration are accelerating, from Paychex data connectors to Claude, to CoreWeave compute expansion and Anthropic’s building lease.
+
+<a href="https://news.carni.ltd/en/weekly/2026-W51/">Read the full weekly analysis</a>
