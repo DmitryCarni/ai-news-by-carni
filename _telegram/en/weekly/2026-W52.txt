@@ -1,0 +1,12 @@
+<b>Weekly highlights:</b>
+18-24 December 2026
+
+🧠 In the cloud, the cost of running a model depends on how much text it receives and generates. For a local deployment, the key question is how much work the available hardware can handle. A price per request alone cannot settle the comparison.
+
+🤖 In a conversation with AI, people can show their phone screen instead of describing every change in words. Generating sound from text reverses that relationship: the more specific the sound they want, the more precisely they need to describe it in words.
+
+🔹 A financial analyst needs a path from a list of companies back to their filings. A marketer needs the audience research behind a brief. Both workflows depend on which documents the model can actually see.
+
+🔒 Watching an agent work and understanding its decisions are different tasks. Even when individual actions are visible, a person may struggle to tell whether the agent departed from the original goal and how that might have affected the outcome.
+
+<a href="https://news.carni.ltd/en/weekly/2026-W52/">Read the full weekly analysis</a>
